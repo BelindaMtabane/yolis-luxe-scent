@@ -1,0 +1,1112 @@
+
+/* ==========================================
+   YOLI'S LUXE SCENT
+   MAIN WEBSITE STYLESHEET
+   Developed by SITEWEB SPARKS
+========================================== */
+
+
+/* ==========================================
+   1. BRAND VARIABLES
+========================================== */
+
+:root {
+    --emerald: #064E3B;
+    --emerald-dark: #03382B;
+    --emerald-light: #126B50;
+
+    --gold: #C9A34A;
+    --gold-light: #E0C47E;
+
+    --cream: #F5F0E6;
+    --cream-light: #FCFAF6;
+    --white: #FFFFFF;
+
+    --text-dark: #242820;
+    --text-muted: #77776E;
+
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    --shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ==========================================
+   2. RESET AND GENERAL STYLES
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream-light);
+    color: var(--text-dark);
+    font-family: var(--font-body);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+section {
+    position: relative;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+
+/* ==========================================
+   3. ANNOUNCEMENT BAR
+========================================== */
+
+.announcement {
+    background: var(--emerald-dark);
+    color: var(--cream);
+    text-align: center;
+    padding: 9px 15px;
+    font-size: 0.75rem;
+    letter-spacing: 1.2px;
+}
+
+
+/* ==========================================
+   4. HEADER AND NAVIGATION
+========================================== */
+
+.header {
+    min-height: 100px;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: var(--cream-light);
+    border-bottom: 1px solid rgba(201, 163, 74, 0.2);
+    position: relative;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+    flex-shrink: 0;
+}
+
+.logo-main {
+    font-family: var(--font-heading);
+    color: var(--emerald);
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.logo-sub {
+    color: var(--gold);
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.navigation a {
+    color: var(--text-dark);
+    font-size: 0.83rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: var(--emerald);
+}
+
+.navigation a.active::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--gold);
+}
+
+.header-button {
+    background: var(--emerald);
+    color: var(--white);
+    padding: 13px 22px;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+    transition: background 0.3s ease;
+}
+
+.header-button:hover {
+    background: var(--emerald-light);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: var(--emerald);
+    font-size: 1.7rem;
+}
+
+
+/* ==========================================
+   5. BUTTONS
+========================================== */
+
+.primary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 15px 26px;
+    background: var(--emerald);
+    color: var(--white);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    border: 1px solid var(--emerald);
+    transition: all 0.3s ease;
+}
+
+.primary-button:hover {
+    background: var(--emerald-dark);
+    border-color: var(--gold);
+    transform: translateY(-3px);
+}
+
+.secondary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 24px;
+    border: 1px solid var(--gold);
+    color: var(--emerald);
+    font-size: 0.78rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.secondary-button:hover {
+    background: var(--gold);
+    color: var(--white);
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--emerald);
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.text-link:hover {
+    color: var(--gold);
+}
+
+
+/* ==========================================
+   6. HERO SECTION
+========================================== */
+
+.hero {
+    min-height: 650px;
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    padding: 75px 10%;
+    gap: 8%;
+    background: var(--cream);
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 540px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    color: var(--emerald-dark);
+    font-family: var(--font-heading);
+    font-size: clamp(3.5rem, 6vw, 6rem);
+    line-height: 1.08;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.hero h1 span,
+.welcome h2 span,
+.experience h2 span,
+.closing h2 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.hero-description {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    max-width: 440px;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-note {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--emerald);
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 0.95rem;
+    margin-top: 38px;
+}
+
+.hero-note span {
+    width: 30px;
+    height: 1px;
+    background: var(--gold);
+}
+
+.hero-image {
+    position: relative;
+    z-index: 2;
+    max-width: 530px;
+    width: 100%;
+}
+
+.image-frame {
+    padding: 12px;
+    border: 1px solid var(--gold);
+    background: var(--cream-light);
+    box-shadow: var(--shadow);
+}
+
+.image-frame img {
+    height: 490px;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: -28px;
+    left: -35px;
+    background: var(--emerald);
+    color: var(--cream);
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: column;
+    min-width: 210px;
+}
+
+.image-caption span {
+    font-size: 0.6rem;
+    color: var(--gold-light);
+    letter-spacing: 2px;
+}
+
+.image-caption strong {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 400;
+}
+
+.hero-decoration {
+    position: absolute;
+    right: 3%;
+    bottom: -160px;
+    font-family: var(--font-heading);
+    font-size: 30rem;
+    color: rgba(6, 78, 59, 0.035);
+    pointer-events: none;
+}
+
+
+/* ==========================================
+   7. WELCOME SECTION
+========================================== */
+
+.welcome {
+    text-align: center;
+    max-width: 820px;
+    margin: auto;
+    padding: 110px 25px;
+}
+
+.welcome h2 {
+    color: var(--emerald-dark);
+    font-family: var(--font-heading);
+    font-size: clamp(2.1rem, 4vw, 3.5rem);
+    line-height: 1.3;
+    font-weight: 500;
+    margin-bottom: 22px;
+}
+
+.welcome > p:not(.eyebrow) {
+    max-width: 660px;
+    margin: 0 auto 25px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+
+/* ==========================================
+   8. SECTION HEADINGS
+========================================== */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 42px;
+}
+
+.section-heading h2 {
+    color: var(--emerald-dark);
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.section-heading > p {
+    max-width: 300px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+
+/* ==========================================
+   9. PROMOTIONS CAROUSEL
+========================================== */
+
+.promotions {
+    background: var(--emerald-dark);
+    padding: 100px 9%;
+    overflow: hidden;
+}
+
+.promotions .section-heading h2 {
+    color: var(--cream);
+}
+
+.promotions .section-heading > p {
+    color: rgba(245, 240, 230, 0.7);
+}
+
+.promotions .eyebrow {
+    color: var(--gold-light);
+}
+
+.promotion-carousel {
+    position: relative;
+    padding: 0 48px;
+}
+
+.promotion-viewport {
+    overflow: hidden;
+    width: 100%;
+}
+
+.promotion-track {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    scroll-snap-type: x mandatory;
+}
+
+.promotion-track::-webkit-scrollbar {
+    display: none;
+}
+
+.promotion-card {
+    flex: 0 0 calc((100% - 50px) / 3);
+    min-width: 0;
+    background: var(--cream-light);
+    scroll-snap-align: start;
+    overflow: hidden;
+}
+
+.promotion-image {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    height: 270px;
+}
+
+.promotion-image img {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s ease;
+}
+
+.promotion-image:hover img {
+    transform: scale(1.06);
+}
+
+.promotion-label {
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    padding: 8px 12px;
+    background: var(--cream);
+    color: var(--emerald);
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.promotion-image-arrow {
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--gold-light);
+    border-radius: 50%;
+    background: var(--emerald);
+    color: var(--cream);
+    font-size: 1.3rem;
+    transition: all 0.3s ease;
+}
+
+.promotion-image:hover .promotion-image-arrow {
+    background: var(--gold);
+    transform: rotate(-45deg);
+}
+
+.promotion-info {
+    padding: 24px 22px 28px;
+}
+
+.promotion-info h3 {
+    font-family: var(--font-heading);
+    color: var(--emerald-dark);
+    font-size: 1.35rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.promotion-info p {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    min-height: 55px;
+    margin-bottom: 15px;
+}
+
+.promotion-info .text-link {
+    font-size: 0.72rem;
+}
+
+.carousel-arrow {
+    position: absolute;
+    top: 35%;
+    z-index: 5;
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    background: var(--emerald);
+    color: var(--cream);
+    font-size: 1.3rem;
+    transition: all 0.3s ease;
+}
+
+.carousel-arrow:hover {
+    background: var(--gold);
+    color: var(--emerald-dark);
+}
+
+.carousel-arrow.previous {
+    left: 0;
+}
+
+.carousel-arrow.next {
+    right: 0;
+}
+
+.carousel-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 35px 48px 0;
+}
+
+.carousel-dots {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.carousel-dot {
+    border: none;
+    background: rgba(245, 240, 230, 0.35);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.carousel-dot.active {
+    background: var(--gold);
+    width: 25px;
+    border-radius: 10px;
+}
+
+.carousel-caption {
+    color: var(--gold-light);
+    font-size: 0.6rem;
+    letter-spacing: 2px;
+}
+
+
+/* ==========================================
+   10. PRODUCT CATEGORIES
+========================================== */
+
+.categories {
+    padding: 110px 9%;
+    background: var(--cream-light);
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.category-card {
+    position: relative;
+    height: 440px;
+    overflow: hidden;
+    background: var(--emerald);
+    display: flex;
+    align-items: end;
+}
+
+.category-card > img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    transition: transform 0.7s ease;
+}
+
+.category-card:hover > img {
+    transform: scale(1.07);
+}
+
+.category-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(3, 35, 26, 0.95),
+        rgba(3, 35, 26, 0.35) 50%,
+        transparent
+    );
+}
+
+.category-info {
+    position: relative;
+    z-index: 2;
+    color: var(--white);
+    padding: 30px 25px;
+    width: 100%;
+}
+
+.category-info > span {
+    color: var(--gold-light);
+    font-size: 0.58rem;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.category-info h3 {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    font-weight: 500;
+    margin: 8px 0;
+}
+
+.category-info p {
+    font-size: 0.77rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 15px;
+}
+
+.category-info strong {
+    font-size: 0.72rem;
+    color: var(--gold-light);
+    font-weight: 600;
+}
+
+.categories-button {
+    text-align: center;
+    margin-top: 45px;
+}
+
+
+/* ==========================================
+   11. BRAND EXPERIENCE SECTION
+========================================== */
+
+.experience {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 9%;
+    padding: 100px 10%;
+    background: var(--cream);
+}
+
+.experience-image {
+    border: 1px solid var(--gold);
+    padding: 10px;
+}
+
+.experience-image img {
+    height: 460px;
+}
+
+.experience-content h2 {
+    color: var(--emerald-dark);
+    font-family: var(--font-heading);
+    font-size: clamp(2.1rem, 3.5vw, 3.2rem);
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 22px;
+}
+
+.experience-content > p:not(.eyebrow) {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 27px;
+    max-width: 450px;
+}
+
+
+/* ==========================================
+   12. CLOSING SECTION
+========================================== */
+
+.closing {
+    text-align: center;
+    padding: 110px 25px;
+    background: var(--emerald);
+    color: var(--cream);
+}
+
+.closing h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 4.5vw, 4rem);
+    font-weight: 500;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.closing > p:not(.eyebrow) {
+    color: rgba(245, 240, 230, 0.8);
+    font-size: 0.88rem;
+    margin-bottom: 30px;
+}
+
+.closing .primary-button {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--emerald-dark);
+}
+
+.closing .primary-button:hover {
+    background: var(--gold-light);
+}
+
+
+/* ==========================================
+   13. FOOTER
+========================================== */
+
+.footer {
+    background: var(--emerald-dark);
+    color: var(--cream);
+    padding: 75px 9% 25px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 70px;
+    padding-bottom: 55px;
+}
+
+.footer-logo {
+    color: var(--gold-light);
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.footer-brand > p {
+    color: rgba(245, 240, 230, 0.75);
+    font-size: 0.8rem;
+    margin-top: 10px;
+}
+
+.footer-description {
+    max-width: 300px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.footer-links h3 {
+    color: var(--gold-light);
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 7px;
+}
+
+.footer-links a {
+    color: rgba(245, 240, 230, 0.75);
+    font-size: 0.78rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--gold-light);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(201, 163, 74, 0.3);
+    padding-top: 23px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    color: rgba(245, 240, 230, 0.65);
+    font-size: 0.7rem;
+}
+
+.developer-credit a {
+    color: var(--gold-light);
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+/* ==========================================
+   14. RESPONSIVE TABLET DESIGN
+========================================== */
+
+@media (max-width: 1050px) {
+
+    .header {
+        padding-left: 5%;
+        padding-right: 5%;
+        gap: 15px;
+    }
+
+    .navigation {
+        gap: 18px;
+    }
+
+    .header-button {
+        display: none;
+    }
+
+    .hero {
+        padding: 70px 7%;
+        gap: 5%;
+    }
+
+    .hero h1 {
+        font-size: 4.3rem;
+    }
+
+    .promotion-card {
+        flex-basis: calc((100% - 25px) / 2);
+    }
+
+    .category-card {
+        height: 390px;
+    }
+
+    .experience {
+        padding: 80px 7%;
+        gap: 6%;
+    }
+
+}
+
+
+/* ==========================================
+   15. RESPONSIVE MOBILE DESIGN
+========================================== */
+
+@media (max-width: 760px) {
+
+    .announcement {
+        font-size: 0.65rem;
+    }
+
+    .header {
+        min-height: 80px;
+        padding: 15px 6%;
+    }
+
+    .logo-main {
+        font-size: 1.5rem;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--cream-light);
+        padding: 20px 6% 25px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        box-shadow: var(--shadow);
+    }
+
+    .navigation.open {
+        display: flex;
+    }
+
+    .navigation a.active::after {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 7% 90px;
+        gap: 55px;
+    }
+
+    .hero h1 {
+        font-size: 3.7rem;
+    }
+
+    .hero-description {
+        font-size: 0.88rem;
+    }
+
+    .hero-image {
+        max-width: 100%;
+    }
+
+    .image-frame img {
+        height: 390px;
+    }
+
+    .image-caption {
+        left: -8px;
+        bottom: -30px;
+    }
+
+    .hero-decoration {
+        font-size: 16rem;
+        bottom: -80px;
+    }
+
+    .welcome {
+        padding: 80px 7%;
+    }
+
+    .welcome h2 {
+        font-size: 2.25rem;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .promotions {
+        padding: 75px 5%;
+    }
+
+    .promotion-carousel {
+        padding: 0 32px;
+    }
+
+    .promotion-card {
+        flex-basis: 100%;
+    }
+
+    .promotion-image {
+        height: 280px;
+    }
+
+    .carousel-arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 1.1rem;
+    }
+
+    .carousel-footer {
+        margin: 28px 32px 0;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .carousel-caption {
+        font-size: 0.52rem;
+    }
+
+    .categories {
+        padding: 80px 7%;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .category-card {
+        height: 420px;
+    }
+
+    .experience {
+        grid-template-columns: 1fr;
+        padding: 75px 7%;
+        gap: 40px;
+    }
+
+    .experience-image img {
+        height: 350px;
+    }
+
+    .closing {
+        padding: 85px 7%;
+    }
+
+    .closing h2 {
+        font-size: 2.6rem;
+    }
+
+    .footer {
+        padding: 60px 7% 25px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px 25px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+
+/* ==========================================
+   16. SMALL MOBILE DEVICES
+========================================== */
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .hero-buttons {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+    }
+
+    .image-frame img {
+        height: 310px;
+    }
+
+    .category-card {
+        height: 350px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+}
