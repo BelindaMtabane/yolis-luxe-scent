@@ -24,34 +24,34 @@
 const promotions = [
 
     {
-        title: "Find Your Signature Scent",
-        description: "Explore fragrances that leave a beautiful impression.",
+        title: "Your Signature Scent Starts Here",
+        description: "Discover beautiful fragrances that express your personality and leave a lasting impression. Find a scent that feels like YOU.",
         image: "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=85",
-        label: "FRAGRANCE COLLECTION",
+        label: "FIND YOUR SIGNATURE SCENT",
         link: "shop.html"
     },
 
     {
-        title: "Everyday Beauty, Elevated",
-        description: "Discover beauty essentials for your everyday routine.",
+        title: "A Little Love for Your Beauty Routine",
+        description: "From everyday essentials to special little treats, explore beauty favourites that help you look good and feel even better.",
         image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85",
-        label: "BEAUTY ESSENTIALS",
+        label: "BEAUTY MADE FOR YOU",
         link: "shop.html"
     },
 
     {
-        title: "A Little Luxury Every Day",
-        description: "Treat yourself to something beautiful.",
+        title: "Because You Deserve a Little Luxury",
+        description: "You don't need a special occasion to treat yourself. Celebrate the little moments and find something beautiful just for you.",
         image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
-        label: "EXPLORE OUR COLLECTION",
+        label: "TREAT YOURSELF",
         link: "shop.html"
     },
 
     {
-        title: "Beauty That Feels Like You",
-        description: "Find the little details that complete your look.",
+        title: "Beauty Is Your Own Kind of Magic",
+        description: "Every person has their own style, personality and sparkle. Explore our collection and discover little things that make you feel special.",
         image: "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=85",
-        label: "DISCOVER SOMETHING SPECIAL",
+        label: "CELEBRATE YOUR BEAUTY",
         link: "gallery.html"
     }
 
@@ -309,3 +309,10 @@ function getPromotionStepSafe() {
     return card.getBoundingClientRect().width + gap;
 
 }
+
+
+// ==========================================
+// END OF YOLI'S LUXE SCENT HOMEPAGE SCRIPT
+// Developed by SITEWEB SPARKS
+// ==========================================
+
