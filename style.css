@@ -1383,3 +1383,283 @@ button:focus-visible {
     }
 
 }
+
+/* =========================================================
+   19. BOTANICAL LUXURY VISUAL ENHANCEMENT
+   YOLI'S LUXE SCENT
+   Developed by SITEWEB SPARKS
+   Emerald | Gold | Elegant Cream
+========================================================= */
+
+/* 1. RICHER OVERALL PAGE ATMOSPHERE */
+
+body {
+    background-color: #F5F0E6;
+    background-image:
+        radial-gradient(ellipse at 5% 12%, rgba(6,78,59,.09), transparent 30%),
+        radial-gradient(ellipse at 95% 30%, rgba(201,163,74,.13), transparent 30%),
+        radial-gradient(ellipse at 10% 85%, rgba(6,78,59,.07), transparent 30%);
+}
+
+/* 2. BOTANICAL PHOTOGRAPHIC DETAILS */
+
+.hero-content::before,
+.experience-content::before,
+.welcome::before,
+.closing::before {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    background-size: cover;
+    background-position: center;
+    border: 2px solid rgba(201,163,74,.65);
+    box-shadow: 0 10px 30px rgba(3,56,43,.13);
+    opacity: .82;
+    z-index: 0;
+}
+
+/* Small botanical image beside hero content */
+.hero-content::before {
+    width: 88px;
+    height: 108px;
+    right: -105px;
+    top: 15px;
+    border-radius: 48% 48% 8px 48%;
+    background-image:
+        url("https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=250&q=80");
+}
+
+/* Botanical image beside the experience text */
+.experience-content::before {
+    width: 95px;
+    height: 115px;
+    right: 0;
+    top: -110px;
+    border-radius: 50% 50% 8px 50%;
+    background-image:
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=250&q=80");
+}
+
+/* Floral accent in the welcome section */
+.welcome::before {
+    width: 100px;
+    height: 100px;
+    left: 5%;
+    top: 20%;
+    border-radius: 50%;
+    background-image:
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=250&q=80");
+}
+
+/* Botanical image near final call to action */
+.closing::before {
+    width: 95px;
+    height: 115px;
+    left: 7%;
+    top: 20%;
+    border-radius: 50% 50% 50% 8px;
+    background-image:
+        url("https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=250&q=80");
+}
+
+/* 3. DECORATIVE GOLD BOTANICAL DETAILS */
+
+.hero,
+.welcome,
+.promotions,
+.categories,
+.experience,
+.closing {
+    background-repeat: no-repeat;
+}
+
+/* Gold leaf-like details around headings */
+.section-heading > div {
+    position: relative;
+}
+
+.section-heading > div::before {
+    content: "❧";
+    position: absolute;
+    right: -55px;
+    top: -35px;
+    font-family: Georgia, serif;
+    font-size: 3.2rem;
+    color: rgba(201,163,74,.55);
+    transform: rotate(-25deg);
+    pointer-events: none;
+}
+
+/* Floral accent beside the welcome heading */
+.welcome h2::after {
+    content: "✿";
+    display: inline-block;
+    margin-left: 15px;
+    color: rgba(201,163,74,.65);
+    font-size: 1.15rem;
+    vertical-align: top;
+}
+
+/* 4. RICHER HERO PRESENTATION */
+
+.hero {
+    background-image:
+        radial-gradient(ellipse at 85% 15%, rgba(201,163,74,.22), transparent 32%),
+        radial-gradient(ellipse at 5% 90%, rgba(6,78,59,.12), transparent 35%),
+        linear-gradient(130deg, #F8F2E7, #EDE2CF 55%, #FCFAF6);
+}
+
+.image-frame {
+    box-shadow:
+        0 20px 45px rgba(3,56,43,.16),
+        0 0 0 8px rgba(201,163,74,.07);
+}
+
+/* 5. MORE VISUAL DEPTH AROUND PROMOTIONS */
+
+.promotions {
+    background-image:
+        radial-gradient(ellipse at 5% 10%, rgba(201,163,74,.20), transparent 32%),
+        radial-gradient(ellipse at 95% 90%, rgba(18,107,80,.65), transparent 38%),
+        linear-gradient(135deg, #022D22, #064E3B 55%, #03382B);
+}
+
+.promotion-card {
+    border: 1px solid rgba(201,163,74,.65);
+    box-shadow: 0 15px 35px rgba(0,0,0,.18);
+}
+
+.promotion-image {
+    border-bottom: 3px solid var(--gold);
+}
+
+.promotion-info {
+    background:
+        linear-gradient(145deg, #FCFAF6, #F0E5D3);
+}
+
+/* 6. PRODUCT CATEGORY VISUAL ENHANCEMENTS */
+
+.categories {
+    background-image:
+        radial-gradient(ellipse at 0% 0%, rgba(6,78,59,.12), transparent 35%),
+        radial-gradient(ellipse at 100% 100%, rgba(201,163,74,.19), transparent 35%),
+        linear-gradient(135deg, #FCFAF6, #F0E6D5);
+}
+
+.category-card {
+    border: 2px solid rgba(201,163,74,.8);
+    box-shadow: 0 15px 35px rgba(3,56,43,.16);
+}
+
+.category-card::after {
+    background: linear-gradient(
+        to top,
+        rgba(3,35,26,.96),
+        rgba(3,35,26,.48) 48%,
+        rgba(3,35,26,.05)
+    );
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 22px 45px rgba(3,56,43,.22);
+}
+
+/* 7. EXPERIENCE SECTION – BOTANICAL CHAMPAGNE */
+
+.experience {
+    background-image:
+        radial-gradient(ellipse at 0% 15%, rgba(201,163,74,.20), transparent 35%),
+        radial-gradient(ellipse at 95% 85%, rgba(6,78,59,.12), transparent 35%),
+        linear-gradient(135deg, #EFE4D2, #FCFAF6);
+}
+
+.experience-image {
+    box-shadow: 0 18px 40px rgba(3,56,43,.16);
+}
+
+/* 8. CLOSING SECTION – EMERALD GARDEN */
+
+.closing {
+    background-image:
+        radial-gradient(ellipse at 10% 15%, rgba(201,163,74,.22), transparent 35%),
+        radial-gradient(ellipse at 90% 90%, rgba(18,107,80,.55), transparent 40%),
+        linear-gradient(135deg, #03382B, #064E3B, #02291F);
+    border-top: 2px solid var(--gold);
+    border-bottom: 2px solid var(--gold);
+}
+
+/* 9. MORE DEFINITION AROUND THE FOOTER */
+
+.footer {
+    background-image:
+        radial-gradient(ellipse at 10% 10%, rgba(201,163,74,.16), transparent 35%),
+        linear-gradient(135deg, #02291F, #03382B);
+    border-top: 3px solid var(--gold);
+}
+
+/* 10. KEEP DECORATIONS BEHIND THE TEXT */
+
+.hero-content,
+.experience-content,
+.welcome > *,
+.closing > *,
+.section-heading > div {
+    position: relative;
+    z-index: 1;
+}
+
+/* 11. RESPONSIVE BOTANICAL DETAILS */
+
+@media (max-width: 760px) {
+
+    .hero-content::before {
+        width: 60px;
+        height: 75px;
+        right: 0;
+        top: -75px;
+    }
+
+    .welcome::before {
+        width: 65px;
+        height: 65px;
+        left: 2%;
+        top: 5%;
+        opacity: .55;
+    }
+
+    .experience-content::before {
+        width: 65px;
+        height: 75px;
+        right: 0;
+        top: -75px;
+    }
+
+    .closing::before {
+        width: 65px;
+        height: 75px;
+        left: 2%;
+        top: 5%;
+        opacity: .55;
+    }
+
+    .section-heading > div::before {
+        font-size: 2rem;
+        right: -25px;
+        top: -25px;
+    }
+
+    .welcome h2::after {
+        font-size: .85rem;
+    }
+}
+
+/* 12. ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .category-card,
+    .promotion-image img {
+        transition: none !important;
+    }
+}
