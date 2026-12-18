@@ -1,6 +1,8 @@
+
 /* ==========================================
    YOLI'S LUXE SCENT
-   MAIN WEBSITE STYLESHEET
+   BOLD LUXURY WEBSITE DESIGN
+   Inspired by Concept 3
    Developed by SITEWEB SPARKS
 ========================================== */
 
@@ -10,24 +12,28 @@
 ========================================== */
 
 :root {
+    --black: #080A08;
+    --black-soft: #101410;
+    --black-card: #151A16;
+
     --emerald: #064E3B;
-    --emerald-dark: #03382B;
+    --emerald-dark: #02291F;
     --emerald-light: #126B50;
 
     --gold: #C9A34A;
-    --gold-light: #E0C47E;
+    --gold-light: #E4C982;
+    --gold-muted: rgba(201, 163, 74, 0.35);
 
     --cream: #F5F0E6;
-    --cream-light: #FCFAF6;
     --white: #FFFFFF;
 
-    --text-dark: #242820;
-    --text-muted: #77776E;
+    --text-light: #E9E5D9;
+    --text-muted: #AAA99F;
 
     --font-heading: 'Playfair Display', serif;
     --font-body: 'DM Sans', sans-serif;
 
-    --shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+    --shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
 }
 
 
@@ -43,11 +49,16 @@
 
 html {
     scroll-behavior: smooth;
+    background: var(--black);
 }
 
 body {
-    background: var(--cream-light);
-    color: var(--text-dark);
+    background:
+        radial-gradient(ellipse at 10% 15%, rgba(201,163,74,0.045), transparent 30%),
+        radial-gradient(ellipse at 90% 65%, rgba(6,78,59,0.12), transparent 35%),
+        var(--black);
+
+    color: var(--text-light);
     font-family: var(--font-body);
     line-height: 1.7;
     overflow-x: hidden;
@@ -74,12 +85,13 @@ section {
 }
 
 .eyebrow {
-    color: var(--gold);
-    font-size: 0.72rem;
+    color: var(--gold-light);
+    font-size: 0.68rem;
     font-weight: 700;
     letter-spacing: 3px;
-    line-height: 1.6;
+    line-height: 1.7;
     margin-bottom: 20px;
+    text-transform: uppercase;
 }
 
 
@@ -89,11 +101,12 @@ section {
 
 .announcement {
     background: var(--emerald-dark);
-    color: var(--cream);
+    color: var(--gold-light);
     text-align: center;
-    padding: 9px 15px;
-    font-size: 0.75rem;
-    letter-spacing: 1.2px;
+    padding: 10px 15px;
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid var(--gold-muted);
 }
 
 
@@ -102,14 +115,17 @@ section {
 ========================================== */
 
 .header {
-    min-height: 100px;
+    min-height: 95px;
     padding: 18px 7%;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 30px;
-    background: var(--cream-light);
-    border-bottom: 1px solid rgba(201, 163, 74, 0.2);
+
+    background: rgba(8, 10, 8, 0.97);
+    border-bottom: 1px solid var(--gold-muted);
+
     position: relative;
     z-index: 100;
 }
@@ -123,66 +139,69 @@ section {
 
 .logo-main {
     font-family: var(--font-heading);
-    color: var(--emerald);
-    font-size: 1.8rem;
-    font-weight: 600;
+    color: var(--gold-light);
+    font-size: 1.85rem;
+    font-weight: 500;
     letter-spacing: 3px;
 }
 
 .logo-sub {
-    color: var(--gold);
-    font-size: 0.62rem;
-    font-weight: 700;
+    color: var(--cream);
+    font-size: 0.6rem;
+    font-weight: 600;
     letter-spacing: 5px;
 }
 
 .navigation {
     display: flex;
     align-items: center;
-    gap: 32px;
+    gap: 30px;
 }
 
 .navigation a {
-    color: var(--text-dark);
-    font-size: 0.83rem;
+    color: var(--text-light);
+    font-size: 0.75rem;
     font-weight: 500;
+    letter-spacing: 0.5px;
     transition: color 0.3s ease;
     position: relative;
 }
 
 .navigation a:hover,
 .navigation a.active {
-    color: var(--emerald);
+    color: var(--gold-light);
 }
 
 .navigation a.active::after {
     content: "";
     position: absolute;
-    bottom: -8px;
+    bottom: -9px;
     left: 0;
     width: 100%;
-    height: 2px;
+    height: 1px;
     background: var(--gold);
 }
 
 .header-button {
-    background: var(--emerald);
-    color: var(--white);
-    padding: 13px 22px;
-    font-size: 0.75rem;
-    letter-spacing: 0.5px;
-    transition: background 0.3s ease;
+    background: transparent;
+    color: var(--gold-light);
+    border: 1px solid var(--gold);
+    padding: 12px 19px;
+    font-size: 0.7rem;
+    letter-spacing: 0.8px;
+    transition: all 0.3s ease;
 }
 
 .header-button:hover {
-    background: var(--emerald-light);
+    background: var(--gold);
+    color: var(--black);
 }
 
 .menu-toggle {
     display: none;
     background: transparent;
     border: none;
-    color: var(--emerald);
+    color: var(--gold-light);
     font-size: 1.7rem;
 }
 
@@ -196,19 +215,23 @@ section {
     align-items: center;
     justify-content: center;
     gap: 18px;
-    padding: 15px 26px;
+
+    padding: 15px 25px;
+
     background: var(--emerald);
     color: var(--white);
-    font-size: 0.78rem;
+
+    border: 1px solid var(--gold);
+    font-size: 0.73rem;
     font-weight: 600;
-    letter-spacing: 0.6px;
-    border: 1px solid var(--emerald);
+    letter-spacing: 0.7px;
+
     transition: all 0.3s ease;
 }
 
 .primary-button:hover {
-    background: var(--emerald-dark);
-    border-color: var(--gold);
+    background: var(--gold);
+    color: var(--black);
     transform: translateY(-3px);
 }
 
@@ -216,31 +239,36 @@ section {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+
     padding: 15px 24px;
+
     border: 1px solid var(--gold);
-    color: var(--emerald);
-    font-size: 0.78rem;
+    color: var(--gold-light);
+
+    font-size: 0.73rem;
     font-weight: 600;
+
     transition: all 0.3s ease;
 }
 
 .secondary-button:hover {
     background: var(--gold);
-    color: var(--white);
+    color: var(--black);
 }
 
 .text-link {
     display: inline-block;
-    color: var(--emerald);
-    font-size: 0.8rem;
-    font-weight: 700;
+    color: var(--gold-light);
+    font-size: 0.77rem;
+    font-weight: 600;
     border-bottom: 1px solid var(--gold);
     padding-bottom: 5px;
-    transition: color 0.3s ease;
+    transition: all 0.3s ease;
 }
 
 .text-link:hover {
-    color: var(--gold);
+    color: var(--white);
+    border-color: var(--white);
 }
 
 
@@ -249,42 +277,66 @@ section {
 ========================================== */
 
 .hero {
-    min-height: 650px;
+    min-height: 660px;
+
     display: grid;
-    grid-template-columns: 1fr 0.9fr;
+    grid-template-columns: 1fr 1fr;
     align-items: center;
-    padding: 75px 10%;
-    gap: 8%;
-    background: var(--cream);
+
+    padding: 85px 9%;
+    gap: 7%;
+
+    background:
+        radial-gradient(ellipse at 75% 45%, rgba(6,78,59,0.3), transparent 42%),
+        linear-gradient(115deg, #080A08 0%, #101610 55%, #07130D 100%);
+
+    border-bottom: 1px solid var(--gold-muted);
     overflow: hidden;
 }
 
+/* Subtle botanical atmosphere */
+
+.hero::before {
+    content: "❧";
+    position: absolute;
+    top: -80px;
+    right: -35px;
+
+    font-family: var(--font-heading);
+    font-size: 24rem;
+    line-height: 1;
+
+    color: rgba(201,163,74,0.055);
+    transform: rotate(-25deg);
+    pointer-events: none;
+}
+
 .hero-content {
-    max-width: 540px;
+    max-width: 550px;
     position: relative;
     z-index: 2;
 }
 
 .hero h1 {
-    color: var(--emerald-dark);
+    color: var(--cream);
     font-family: var(--font-heading);
-    font-size: clamp(3.5rem, 6vw, 6rem);
-    line-height: 1.08;
+    font-size: clamp(3.5rem, 6vw, 6.1rem);
+    line-height: 1.04;
     font-weight: 500;
-    margin-bottom: 25px;
+    margin-bottom: 27px;
 }
 
 .hero h1 span,
 .welcome h2 span,
 .experience h2 span,
 .closing h2 span {
-    color: var(--gold);
+    color: var(--gold-light);
     font-style: italic;
 }
 
 .hero-description {
     color: var(--text-muted);
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     max-width: 440px;
     margin-bottom: 32px;
 }
@@ -293,22 +345,24 @@ section {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 14px;
 }
 
 .hero-note {
     display: flex;
     align-items: center;
     gap: 12px;
-    color: var(--emerald);
+
+    color: var(--gold-light);
     font-family: var(--font-heading);
     font-style: italic;
-    font-size: 0.95rem;
-    margin-top: 38px;
+    font-size: 0.9rem;
+
+    margin-top: 35px;
 }
 
 .hero-note span {
-    width: 30px;
+    width: 32px;
     height: 1px;
     background: var(--gold);
 }
@@ -316,35 +370,51 @@ section {
 .hero-image {
     position: relative;
     z-index: 2;
-    max-width: 530px;
+    max-width: 560px;
     width: 100%;
+    justify-self: end;
 }
 
 .image-frame {
-    padding: 12px;
+    padding: 10px;
     border: 1px solid var(--gold);
-    background: var(--cream-light);
+    background: #111711;
     box-shadow: var(--shadow);
+    position: relative;
+}
+
+.image-frame::before {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border: 1px solid rgba(201,163,74,0.25);
+    pointer-events: none;
+    z-index: 2;
 }
 
 .image-frame img {
-    height: 490px;
+    height: 480px;
+    filter: saturate(0.9);
 }
 
 .image-caption {
     position: absolute;
-    bottom: -28px;
+    bottom: -25px;
     left: -35px;
-    background: var(--emerald);
+
+    background: var(--emerald-dark);
+    border: 1px solid var(--gold);
+
     color: var(--cream);
-    padding: 20px 30px;
+    padding: 18px 27px;
+
     display: flex;
     flex-direction: column;
-    min-width: 210px;
+    min-width: 220px;
 }
 
 .image-caption span {
-    font-size: 0.6rem;
+    font-size: 0.58rem;
     color: var(--gold-light);
     letter-spacing: 2px;
 }
@@ -359,9 +429,11 @@ section {
     position: absolute;
     right: 3%;
     bottom: -160px;
+
     font-family: var(--font-heading);
     font-size: 30rem;
-    color: rgba(6, 78, 59, 0.035);
+    color: rgba(201,163,74,0.035);
+
     pointer-events: none;
 }
 
@@ -371,26 +443,60 @@ section {
 ========================================== */
 
 .welcome {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 85px 12%;
+
     text-align: center;
-    max-width: 820px;
-    margin: auto;
-    padding: 110px 25px;
+
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(6,78,59,0.2), transparent 55%),
+        var(--black-soft);
+
+    border-bottom: 1px solid var(--gold-muted);
+    overflow: hidden;
+}
+
+.welcome::before {
+    content: "✧";
+    position: absolute;
+    left: 8%;
+    top: 15%;
+    font-size: 5rem;
+    color: rgba(201,163,74,0.18);
+}
+
+.welcome::after {
+    content: "❧";
+    position: absolute;
+    right: 5%;
+    bottom: -50px;
+    font-size: 12rem;
+    color: rgba(201,163,74,0.07);
+    transform: rotate(-25deg);
+    pointer-events: none;
+}
+
+.welcome > * {
+    position: relative;
+    z-index: 1;
 }
 
 .welcome h2 {
-    color: var(--emerald-dark);
+    color: var(--cream);
     font-family: var(--font-heading);
-    font-size: clamp(2.1rem, 4vw, 3.5rem);
+    font-size: clamp(2.2rem, 4vw, 3.6rem);
     line-height: 1.3;
     font-weight: 500;
     margin-bottom: 22px;
 }
 
 .welcome > p:not(.eyebrow) {
-    max-width: 660px;
+    max-width: 680px;
     margin: 0 auto 25px;
     color: var(--text-muted);
-    font-size: 0.9rem;
+    font-size: 0.88rem;
 }
 
 
@@ -403,11 +509,22 @@ section {
     justify-content: space-between;
     align-items: end;
     gap: 30px;
-    margin-bottom: 42px;
+    margin-bottom: 45px;
+    position: relative;
+}
+
+.section-heading::after {
+    content: "";
+    position: absolute;
+    bottom: -18px;
+    left: 0;
+    width: 75px;
+    height: 1px;
+    background: var(--gold);
 }
 
 .section-heading h2 {
-    color: var(--emerald-dark);
+    color: var(--cream);
     font-family: var(--font-heading);
     font-size: clamp(2rem, 3.5vw, 3rem);
     font-weight: 500;
@@ -417,7 +534,7 @@ section {
 .section-heading > p {
     max-width: 300px;
     color: var(--text-muted);
-    font-size: 0.85rem;
+    font-size: 0.82rem;
 }
 
 
@@ -426,9 +543,32 @@ section {
 ========================================== */
 
 .promotions {
-    background: var(--emerald-dark);
     padding: 100px 9%;
     overflow: hidden;
+
+    background:
+        radial-gradient(ellipse at 10% 10%, rgba(201,163,74,0.09), transparent 35%),
+        radial-gradient(ellipse at 90% 90%, rgba(18,107,80,0.25), transparent 40%),
+        linear-gradient(135deg, #07120D, #0D1711 55%, #07100B);
+
+    border-top: 1px solid var(--gold-muted);
+    border-bottom: 1px solid var(--gold-muted);
+}
+
+.promotions::before {
+    content: "❧";
+    position: absolute;
+    right: -30px;
+    top: 5px;
+    font-size: 16rem;
+    color: rgba(201,163,74,0.045);
+    transform: rotate(20deg);
+    pointer-events: none;
+}
+
+.promotions > * {
+    position: relative;
+    z-index: 1;
 }
 
 .promotions .section-heading h2 {
@@ -436,7 +576,7 @@ section {
 }
 
 .promotions .section-heading > p {
-    color: rgba(245, 240, 230, 0.7);
+    color: var(--text-muted);
 }
 
 .promotions .eyebrow {
@@ -455,7 +595,8 @@ section {
 
 .promotion-track {
     display: flex;
-    gap: 25px;
+    gap: 24px;
+
     overflow-x: auto;
     scroll-behavior: smooth;
     scrollbar-width: none;
@@ -467,105 +608,132 @@ section {
 }
 
 .promotion-card {
-    flex: 0 0 calc((100% - 50px) / 3);
+    flex: 0 0 calc((100% - 48px) / 3);
     min-width: 0;
-    background: var(--cream-light);
+
+    background: var(--black-card);
+    border: 1px solid var(--gold-muted);
+
     scroll-snap-align: start;
     overflow: hidden;
+
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.promotion-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
 }
 
 .promotion-image {
     display: block;
     position: relative;
     overflow: hidden;
-    height: 270px;
+    height: 265px;
 }
 
 .promotion-image img {
     width: 100%;
     height: 100%;
-    transition: transform 0.6s ease;
+    transition: transform 0.7s ease;
+    filter: saturate(0.9);
 }
 
 .promotion-image:hover img {
-    transform: scale(1.06);
+    transform: scale(1.07);
 }
 
 .promotion-label {
     position: absolute;
-    left: 15px;
-    top: 15px;
-    padding: 8px 12px;
-    background: var(--cream);
-    color: var(--emerald);
-    font-size: 0.58rem;
+    left: 14px;
+    top: 14px;
+
+    padding: 8px 11px;
+
+    background: rgba(8,10,8,0.9);
+    border: 1px solid var(--gold-muted);
+
+    color: var(--gold-light);
+    font-size: 0.55rem;
     font-weight: 700;
     letter-spacing: 1px;
 }
 
 .promotion-image-arrow {
     position: absolute;
-    right: 18px;
-    bottom: 18px;
-    width: 43px;
-    height: 43px;
+    right: 17px;
+    bottom: 17px;
+
+    width: 42px;
+    height: 42px;
+
     display: grid;
     place-items: center;
-    border: 1px solid var(--gold-light);
+
+    border: 1px solid var(--gold);
     border-radius: 50%;
-    background: var(--emerald);
-    color: var(--cream);
+
+    background: var(--emerald-dark);
+    color: var(--gold-light);
+
     font-size: 1.3rem;
     transition: all 0.3s ease;
 }
 
 .promotion-image:hover .promotion-image-arrow {
     background: var(--gold);
+    color: var(--black);
     transform: rotate(-45deg);
 }
 
 .promotion-info {
-    padding: 24px 22px 28px;
+    padding: 23px 21px 27px;
+    background: linear-gradient(145deg, #171C17, #101410);
 }
 
 .promotion-info h3 {
     font-family: var(--font-heading);
-    color: var(--emerald-dark);
-    font-size: 1.35rem;
+    color: var(--cream);
+    font-size: 1.3rem;
     font-weight: 500;
     margin-bottom: 8px;
 }
 
 .promotion-info p {
     color: var(--text-muted);
-    font-size: 0.8rem;
+    font-size: 0.77rem;
     min-height: 55px;
     margin-bottom: 15px;
 }
 
 .promotion-info .text-link {
-    font-size: 0.72rem;
+    font-size: 0.7rem;
 }
 
 .carousel-arrow {
     position: absolute;
     top: 35%;
     z-index: 5;
-    width: 43px;
-    height: 43px;
+
+    width: 42px;
+    height: 42px;
+
     display: grid;
     place-items: center;
+
     border: 1px solid var(--gold);
     border-radius: 50%;
-    background: var(--emerald);
-    color: var(--cream);
+
+    background: var(--black);
+    color: var(--gold-light);
+
     font-size: 1.3rem;
     transition: all 0.3s ease;
 }
 
 .carousel-arrow:hover {
     background: var(--gold);
-    color: var(--emerald-dark);
+    color: var(--black);
 }
 
 .carousel-arrow.previous {
@@ -591,7 +759,7 @@ section {
 
 .carousel-dot {
     border: none;
-    background: rgba(245, 240, 230, 0.35);
+    background: rgba(245,240,230,0.3);
     width: 8px;
     height: 8px;
     border-radius: 50%;
@@ -606,95 +774,164 @@ section {
 
 .carousel-caption {
     color: var(--gold-light);
-    font-size: 0.6rem;
+    font-size: 0.58rem;
     letter-spacing: 2px;
 }
 
 
 /* ==========================================
    10. PRODUCT CATEGORIES
+   HORIZONTAL IMAGE SLIDER
 ========================================== */
 
 .categories {
-    padding: 110px 9%;
-    background: var(--cream-light);
+    padding: 100px 9%;
+    overflow: hidden;
+
+    background:
+        radial-gradient(ellipse at 0% 0%, rgba(201,163,74,0.08), transparent 35%),
+        radial-gradient(ellipse at 100% 100%, rgba(6,78,59,0.18), transparent 40%),
+        var(--black);
 }
 
+.categories::before {
+    content: "❧";
+    position: absolute;
+    left: -45px;
+    bottom: -80px;
+    font-size: 17rem;
+    color: rgba(201,163,74,0.05);
+    transform: rotate(35deg);
+    pointer-events: none;
+}
+
+.categories > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* The categories now slide horizontally */
+
 .category-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    display: flex;
+    gap: 22px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding: 8px 3px 22px;
+
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: var(--gold) var(--black-soft);
+}
+
+.category-grid::-webkit-scrollbar {
+    height: 5px;
+}
+
+.category-grid::-webkit-scrollbar-track {
+    background: var(--black-soft);
+}
+
+.category-grid::-webkit-scrollbar-thumb {
+    background: var(--gold);
+    border-radius: 10px;
 }
 
 .category-card {
     position: relative;
-    height: 440px;
+
+    flex: 0 0 calc((100% - 44px) / 3);
+    min-width: 0;
+
+    height: 450px;
     overflow: hidden;
-    background: var(--emerald);
+
+    background: var(--emerald-dark);
+    border: 1px solid var(--gold-muted);
+
     display: flex;
     align-items: end;
+
+    scroll-snap-align: start;
+
+    transition: border-color 0.3s ease;
+}
+
+.category-card:hover {
+    border-color: var(--gold);
 }
 
 .category-card > img {
     position: absolute;
     inset: 0;
+
+    width: 100%;
     height: 100%;
-    transition: transform 0.7s ease;
+
+    transition: transform 0.8s ease;
+    filter: saturate(0.85);
 }
 
 .category-card:hover > img {
-    transform: scale(1.07);
+    transform: scale(1.08);
 }
 
 .category-card::after {
     content: "";
     position: absolute;
     inset: 0;
+
     background: linear-gradient(
         to top,
-        rgba(3, 35, 26, 0.95),
-        rgba(3, 35, 26, 0.35) 50%,
-        transparent
+        rgba(3, 12, 8, 0.97) 0%,
+        rgba(3, 12, 8, 0.78) 35%,
+        rgba(3, 12, 8, 0.15) 75%,
+        rgba(3, 12, 8, 0.05) 100%
     );
 }
 
 .category-info {
     position: relative;
     z-index: 2;
+
     color: var(--white);
-    padding: 30px 25px;
+    padding: 28px 25px;
     width: 100%;
 }
 
 .category-info > span {
     color: var(--gold-light);
-    font-size: 0.58rem;
+    font-size: 0.57rem;
     letter-spacing: 1.5px;
     font-weight: 700;
 }
 
 .category-info h3 {
     font-family: var(--font-heading);
-    font-size: 1.75rem;
+    font-size: 1.8rem;
     font-weight: 500;
+    color: var(--cream);
     margin: 8px 0;
 }
 
 .category-info p {
-    font-size: 0.77rem;
-    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.78);
     margin-bottom: 15px;
 }
 
 .category-info strong {
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     color: var(--gold-light);
     font-weight: 600;
 }
 
 .categories-button {
     text-align: center;
-    margin-top: 45px;
+    margin-top: 35px;
 }
 
 
@@ -707,21 +944,52 @@ section {
     grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 9%;
+
     padding: 100px 10%;
-    background: var(--cream);
+
+    background:
+        radial-gradient(ellipse at 15% 50%, rgba(6,78,59,0.3), transparent 45%),
+        linear-gradient(120deg, #101610, #080A08);
+
+    border-top: 1px solid var(--gold-muted);
+    border-bottom: 1px solid var(--gold-muted);
+    overflow: hidden;
+}
+
+.experience::after {
+    content: "❧";
+    position: absolute;
+    right: -30px;
+    top: -70px;
+    font-size: 19rem;
+    color: rgba(201,163,74,0.045);
+    transform: rotate(-20deg);
+    pointer-events: none;
 }
 
 .experience-image {
+    position: relative;
+    z-index: 1;
+
     border: 1px solid var(--gold);
-    padding: 10px;
+    padding: 9px;
+
+    background: var(--black-card);
+    box-shadow: var(--shadow);
 }
 
 .experience-image img {
     height: 460px;
+    filter: saturate(0.9);
+}
+
+.experience-content {
+    position: relative;
+    z-index: 1;
 }
 
 .experience-content h2 {
-    color: var(--emerald-dark);
+    color: var(--cream);
     font-family: var(--font-heading);
     font-size: clamp(2.1rem, 3.5vw, 3.2rem);
     font-weight: 500;
@@ -731,7 +999,7 @@ section {
 
 .experience-content > p:not(.eyebrow) {
     color: var(--text-muted);
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     margin-bottom: 27px;
     max-width: 450px;
 }
@@ -743,9 +1011,42 @@ section {
 
 .closing {
     text-align: center;
-    padding: 110px 25px;
-    background: var(--emerald);
+    padding: 105px 25px;
+
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(201,163,74,0.15), transparent 45%),
+        radial-gradient(ellipse at 50% 100%, rgba(18,107,80,0.4), transparent 55%),
+        linear-gradient(135deg, #02291F, #064E3B, #02291F);
+
     color: var(--cream);
+
+    border-top: 1px solid var(--gold);
+    border-bottom: 1px solid var(--gold);
+    overflow: hidden;
+}
+
+.closing::before {
+    content: "✧";
+    position: absolute;
+    left: 8%;
+    top: 15%;
+    font-size: 4rem;
+    color: rgba(201,163,74,0.3);
+}
+
+.closing::after {
+    content: "❧";
+    position: absolute;
+    right: 5%;
+    bottom: -100px;
+    font-size: 16rem;
+    color: rgba(201,163,74,0.08);
+    pointer-events: none;
+}
+
+.closing > * {
+    position: relative;
+    z-index: 1;
 }
 
 .closing h2 {
@@ -754,18 +1055,19 @@ section {
     font-weight: 500;
     line-height: 1.25;
     margin-bottom: 20px;
+    color: var(--cream);
 }
 
 .closing > p:not(.eyebrow) {
-    color: rgba(245, 240, 230, 0.8);
-    font-size: 0.88rem;
+    color: rgba(245,240,230,0.8);
+    font-size: 0.86rem;
     margin-bottom: 30px;
 }
 
 .closing .primary-button {
     background: var(--gold);
     border-color: var(--gold);
-    color: var(--emerald-dark);
+    color: var(--black);
 }
 
 .closing .primary-button:hover {
@@ -778,9 +1080,13 @@ section {
 ========================================== */
 
 .footer {
-    background: var(--emerald-dark);
+    background:
+        radial-gradient(ellipse at 10% 0%, rgba(201,163,74,0.08), transparent 40%),
+        linear-gradient(135deg, #080A08, #0C1510, #080A08);
+
     color: var(--cream);
     padding: 75px 9% 25px;
+    border-top: 1px solid var(--gold-muted);
 }
 
 .footer-content {
@@ -798,7 +1104,7 @@ section {
 }
 
 .footer-brand > p {
-    color: rgba(245, 240, 230, 0.75);
+    color: rgba(245,240,230,0.7);
     font-size: 0.8rem;
     margin-top: 10px;
 }
@@ -822,8 +1128,8 @@ section {
 }
 
 .footer-links a {
-    color: rgba(245, 240, 230, 0.75);
-    font-size: 0.78rem;
+    color: rgba(245,240,230,0.7);
+    font-size: 0.77rem;
     transition: color 0.3s ease;
 }
 
@@ -832,8 +1138,9 @@ section {
 }
 
 .footer-bottom {
-    border-top: 1px solid rgba(201, 163, 74, 0.3);
+    border-top: 1px solid var(--gold-muted);
     padding-top: 23px;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -842,8 +1149,8 @@ section {
 }
 
 .footer-bottom p {
-    color: rgba(245, 240, 230, 0.65);
-    font-size: 0.7rem;
+    color: rgba(245,240,230,0.6);
+    font-size: 0.68rem;
 }
 
 .developer-credit a {
@@ -854,7 +1161,7 @@ section {
 
 
 /* ==========================================
-   14. RESPONSIVE TABLET DESIGN
+   14. TABLET RESPONSIVE DESIGN
 ========================================== */
 
 @media (max-width: 1050px) {
@@ -882,12 +1189,17 @@ section {
         font-size: 4.3rem;
     }
 
+    .image-frame img {
+        height: 420px;
+    }
+
     .promotion-card {
-        flex-basis: calc((100% - 25px) / 2);
+        flex-basis: calc((100% - 24px) / 2);
     }
 
     .category-card {
-        height: 390px;
+        flex-basis: calc((100% - 22px) / 2);
+        height: 420px;
     }
 
     .experience {
@@ -899,13 +1211,14 @@ section {
 
 
 /* ==========================================
-   15. RESPONSIVE MOBILE DESIGN
+   15. MOBILE RESPONSIVE DESIGN
 ========================================== */
 
 @media (max-width: 760px) {
 
     .announcement {
-        font-size: 0.65rem;
+        font-size: 0.61rem;
+        letter-spacing: 0.8px;
     }
 
     .header {
@@ -923,15 +1236,22 @@ section {
 
     .navigation {
         display: none;
+
         position: absolute;
         top: 100%;
         left: 0;
+
         width: 100%;
-        background: var(--cream-light);
-        padding: 20px 6% 25px;
+
+        background: #0D130F;
+        border-bottom: 1px solid var(--gold);
+
+        padding: 22px 6% 26px;
+
         flex-direction: column;
         align-items: flex-start;
         gap: 20px;
+
         box-shadow: var(--shadow);
     }
 
@@ -945,7 +1265,7 @@ section {
 
     .hero {
         grid-template-columns: 1fr;
-        padding: 65px 7% 90px;
+        padding: 65px 7% 85px;
         gap: 55px;
     }
 
@@ -954,7 +1274,7 @@ section {
     }
 
     .hero-description {
-        font-size: 0.88rem;
+        font-size: 0.86rem;
     }
 
     .hero-image {
@@ -966,8 +1286,8 @@ section {
     }
 
     .image-caption {
-        left: -8px;
-        bottom: -30px;
+        left: -7px;
+        bottom: -28px;
     }
 
     .hero-decoration {
@@ -975,12 +1295,24 @@ section {
         bottom: -80px;
     }
 
+    .hero::before {
+        font-size: 15rem;
+    }
+
     .welcome {
-        padding: 80px 7%;
+        padding: 75px 7%;
     }
 
     .welcome h2 {
         font-size: 2.25rem;
+    }
+
+    .welcome::before {
+        font-size: 3rem;
+    }
+
+    .welcome::after {
+        font-size: 7rem;
     }
 
     .section-heading {
@@ -994,7 +1326,7 @@ section {
     }
 
     .promotion-carousel {
-        padding: 0 32px;
+        padding: 0 30px;
     }
 
     .promotion-card {
@@ -1006,32 +1338,36 @@ section {
     }
 
     .carousel-arrow {
-        width: 35px;
-        height: 35px;
-        font-size: 1.1rem;
+        width: 34px;
+        height: 34px;
+        font-size: 1.05rem;
     }
 
     .carousel-footer {
-        margin: 28px 32px 0;
+        margin: 28px 30px 0;
         gap: 15px;
         flex-wrap: wrap;
     }
 
     .carousel-caption {
-        font-size: 0.52rem;
+        font-size: 0.5rem;
     }
 
     .categories {
-        padding: 80px 7%;
+        padding: 75px 6%;
     }
 
     .category-grid {
-        grid-template-columns: 1fr;
-        gap: 22px;
+        gap: 16px;
     }
 
     .category-card {
+        flex: 0 0 82%;
         height: 420px;
+    }
+
+    .category-info {
+        padding: 25px 20px;
     }
 
     .experience {
@@ -1044,12 +1380,20 @@ section {
         height: 350px;
     }
 
+    .experience::after {
+        font-size: 10rem;
+    }
+
     .closing {
-        padding: 85px 7%;
+        padding: 80px 7%;
     }
 
     .closing h2 {
         font-size: 2.6rem;
+    }
+
+    .closing::after {
+        font-size: 9rem;
     }
 
     .footer {
@@ -1097,7 +1441,8 @@ section {
     }
 
     .category-card {
-        height: 350px;
+        flex-basis: 90%;
+        height: 360px;
     }
 
     .footer-content {
@@ -1109,596 +1454,26 @@ section {
     }
 
 }
-/* ==================================================
-   17. YOLI'S LUXE SCENT
-   PREMIUM BACKGROUND & DECORATIVE DESIGN UPGRADE
-   SITEWEB SPARKS
-================================================== */
 
 
-/* ---------- LUXURY BACKGROUND TEXTURE ---------- */
+/* ==========================================
+   17. ACCESSIBILITY AND MOTION
+========================================== */
 
-body {
-    background-color: #FCFAF6;
-
-    background-image:
-        radial-gradient(ellipse at 10% 15%, rgba(201,163,74,0.10), transparent 28%),
-        radial-gradient(ellipse at 90% 45%, rgba(6,78,59,0.055), transparent 32%),
-        repeating-linear-gradient(
-            135deg,
-            transparent 0px,
-            transparent 75px,
-            rgba(201,163,74,0.018) 76px,
-            transparent 77px
-        );
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--gold-light);
+    outline-offset: 4px;
 }
-
-
-/* ---------- GOLD SECTION ORNAMENTS ---------- */
-
-.hero,
-.welcome,
-.promotions,
-.categories,
-.experience,
-.closing {
-    position: relative;
-    isolation: isolate;
-}
-
-.hero::before,
-.welcome::before,
-.promotions::before,
-.categories::before,
-.experience::before,
-.closing::before {
-    content: "";
-    position: absolute;
-    pointer-events: none;
-    z-index: -1;
-    width: 260px;
-    height: 260px;
-    border: 1px solid rgba(201,163,74,0.45);
-    border-radius: 50%;
-}
-
-.hero::after,
-.welcome::after,
-.promotions::after,
-.categories::after,
-.experience::after,
-.closing::after {
-    content: "✧";
-    position: absolute;
-    pointer-events: none;
-    z-index: -1;
-    color: rgba(201,163,74,0.65);
-    font-size: 2rem;
-}
-
-
-/* ---------- HERO: LUXURY SHOWCASE ---------- */
-
-.hero {
-    background:
-        radial-gradient(ellipse at 80% 25%, rgba(224,196,126,0.25), transparent 35%),
-        radial-gradient(ellipse at 10% 85%, rgba(6,78,59,0.10), transparent 35%),
-        linear-gradient(135deg, #F9F4E9 0%, #F1E8D7 50%, #FCFAF6 100%);
-}
-
-.hero::before {
-    width: 430px;
-    height: 430px;
-    right: -180px;
-    top: -160px;
-    box-shadow:
-        0 0 0 20px rgba(201,163,74,0.08),
-        0 0 0 42px rgba(201,163,74,0.06),
-        0 0 0 65px rgba(201,163,74,0.035);
-}
-
-.hero::after {
-    content: "✦";
-    right: 8%;
-    top: 12%;
-    font-size: 3rem;
-}
-
-.image-frame {
-    background: #F5EBD8;
-    border: 2px solid var(--gold);
-    outline: 1px solid rgba(201,163,74,0.4);
-    outline-offset: 5px;
-    box-shadow: 0 20px 55px rgba(3,56,43,0.16);
-}
-
-.hero-decoration {
-    color: rgba(6,78,59,0.055);
-}
-
-
-/* ---------- WELCOME: ORNAMENTAL FEATURE ---------- */
-
-.welcome {
-    max-width: 100%;
-    padding: 115px 25px;
-    background:
-        radial-gradient(ellipse at center, #FFFFFF 0%, #F8F1E5 65%, #F0E6D5 100%);
-}
-
-.welcome::before {
-    left: -130px;
-    bottom: -100px;
-    width: 300px;
-    height: 300px;
-    box-shadow:
-        0 0 0 20px rgba(201,163,74,0.08),
-        0 0 0 40px rgba(201,163,74,0.05);
-}
-
-.welcome::after {
-    content: "❧";
-    right: 8%;
-    top: 15%;
-    font-size: 5rem;
-    transform: rotate(-20deg);
-    color: rgba(6,78,59,0.12);
-}
-
-
-/* ---------- GOLD DECORATIVE SECTION DIVIDERS ---------- */
-
-.section-heading {
-    position: relative;
-}
-
-.section-heading::after {
-    content: "";
-    position: absolute;
-    bottom: -15px;
-    left: 0;
-    width: 85px;
-    height: 2px;
-    background: linear-gradient(
-        90deg,
-        var(--gold),
-        rgba(201,163,74,0.05)
-    );
-}
-
-
-/* ---------- PROMOTIONS: DEEP EMERALD LUXURY ---------- */
-
-.promotions {
-    background:
-        radial-gradient(ellipse at 15% 20%, rgba(201,163,74,0.17), transparent 35%),
-        radial-gradient(ellipse at 85% 90%, rgba(18,107,80,0.65), transparent 40%),
-        linear-gradient(135deg, #02271D, #064E3B 55%, #02291F);
-    border-top: 3px solid var(--gold);
-    border-bottom: 3px solid var(--gold);
-}
-
-.promotions::before {
-    width: 400px;
-    height: 400px;
-    right: -180px;
-    top: -170px;
-    border-color: rgba(224,196,126,0.45);
-    box-shadow:
-        0 0 0 25px rgba(224,196,126,0.06),
-        0 0 0 50px rgba(224,196,126,0.04);
-}
-
-.promotions::after {
-    content: "✧";
-    left: 5%;
-    bottom: 8%;
-    font-size: 4rem;
-    color: rgba(224,196,126,0.35);
-}
-
-.promotion-card {
-    border: 1px solid rgba(201,163,74,0.65);
-    box-shadow: 0 12px 35px rgba(0,0,0,0.22);
-}
-
-.promotion-info {
-    background:
-        linear-gradient(145deg, #FFFDF9, #F1E7D6);
-}
-
-
-/* ---------- CATEGORIES: CREAM MARBLE ---------- */
-
-.categories {
-    background:
-        radial-gradient(ellipse at 0% 0%, rgba(201,163,74,0.17), transparent 35%),
-        radial-gradient(ellipse at 100% 100%, rgba(6,78,59,0.08), transparent 35%),
-        repeating-linear-gradient(
-            120deg,
-            transparent 0px,
-            transparent 120px,
-            rgba(201,163,74,0.045) 121px,
-            transparent 123px
-        ),
-        linear-gradient(135deg, #F9F5EC, #EEE4D3, #FCFAF6);
-}
-
-.categories::before {
-    width: 380px;
-    height: 380px;
-    right: -190px;
-    top: -150px;
-    box-shadow:
-        0 0 0 25px rgba(201,163,74,0.07),
-        0 0 0 50px rgba(201,163,74,0.04);
-}
-
-.categories::after {
-    content: "❧";
-    left: 3%;
-    bottom: 5%;
-    font-size: 5rem;
-    color: rgba(6,78,59,0.12);
-    transform: rotate(35deg);
-}
-
-.category-card {
-    border: 2px solid var(--gold);
-    box-shadow: 0 15px 35px rgba(3,56,43,0.15);
-}
-
-.category-card:hover {
-    box-shadow: 0 20px 45px rgba(3,56,43,0.23);
-}
-
-
-/* ---------- EXPERIENCE: CHAMPAGNE LUXURY ---------- */
-
-.experience {
-    background:
-        radial-gradient(ellipse at 90% 10%, rgba(201,163,74,0.23), transparent 35%),
-        radial-gradient(ellipse at 0% 100%, rgba(6,78,59,0.10), transparent 35%),
-        linear-gradient(120deg, #EDE2CF, #FBF7EF, #F0E5D2);
-}
-
-.experience::before {
-    left: -150px;
-    bottom: -150px;
-    width: 400px;
-    height: 400px;
-    box-shadow:
-        0 0 0 25px rgba(201,163,74,0.08),
-        0 0 0 50px rgba(201,163,74,0.04);
-}
-
-.experience::after {
-    content: "✧";
-    right: 8%;
-    top: 8%;
-    font-size: 4rem;
-    color: rgba(201,163,74,0.35);
-}
-
-.experience-image {
-    background: linear-gradient(135deg, #FFFDF9, #E9D8BA);
-    outline: 1px solid rgba(201,163,74,0.5);
-    outline-offset: 5px;
-    box-shadow: 0 18px 45px rgba(3,56,43,0.14);
-}
-
-
-/* ---------- CLOSING: JEWEL-BOX EMERALD ---------- */
-
-.closing {
-    background:
-        radial-gradient(ellipse at 50% 0%, rgba(224,196,126,0.22), transparent 40%),
-        radial-gradient(ellipse at 0% 100%, rgba(18,107,80,0.65), transparent 45%),
-        linear-gradient(135deg, #02291F, #064E3B, #03382B);
-    border-top: 2px solid var(--gold);
-    border-bottom: 2px solid var(--gold);
-}
-
-.closing::before {
-    width: 350px;
-    height: 350px;
-    right: -170px;
-    bottom: -180px;
-    border-color: rgba(224,196,126,0.4);
-    box-shadow:
-        0 0 0 22px rgba(224,196,126,0.07),
-        0 0 0 45px rgba(224,196,126,0.04);
-}
-
-.closing::after {
-    content: "✦";
-    left: 8%;
-    top: 15%;
-    font-size: 3rem;
-    color: rgba(224,196,126,0.55);
-}
-
-
-/* ---------- FOOTER: GOLD FINISH ---------- */
-
-.footer {
-    background:
-        radial-gradient(ellipse at 10% 0%, rgba(201,163,74,0.13), transparent 40%),
-        linear-gradient(135deg, #02271D, #03382B, #02291F);
-    border-top: 3px solid var(--gold);
-    position: relative;
-}
-
-.footer::before {
-    content: "";
-    display: block;
-    width: 100%;
-    height: 1px;
-    background: linear-gradient(
-        90deg,
-        transparent,
-        var(--gold),
-        transparent
-    );
-    margin-bottom: 35px;
-}
-
-
-/* ---------- HEADER FINISH ---------- */
-
-.header {
-    background:
-        linear-gradient(135deg, #FCFAF6, #F5EBDD, #FCFAF6);
-    border-bottom: 2px solid rgba(201,163,74,0.4);
-    box-shadow: 0 5px 20px rgba(3,56,43,0.06);
-}
-
-
-/* ---------- IMAGE FRAME DETAILS ---------- */
-
-.image-frame,
-.experience-image {
-    position: relative;
-}
-
-.image-frame::after,
-.experience-image::after {
-    content: "✧";
-    position: absolute;
-    top: -19px;
-    right: -15px;
-    color: var(--gold);
-    font-size: 2rem;
-    z-index: 3;
-}
-
-
-/* ---------- MOBILE DECORATION ADJUSTMENTS ---------- */
-
-@media (max-width: 760px) {
-
-    .hero::before,
-    .categories::before,
-    .promotions::before,
-    .experience::before,
-    .closing::before {
-        width: 180px;
-        height: 180px;
-    }
-
-    .hero::after,
-    .closing::after {
-        font-size: 2rem;
-    }
-
-    .welcome::after,
-    .categories::after {
-        font-size: 3rem;
-    }
-
-    .section-heading::after {
-        bottom: -12px;
-    }
-
-    .image-frame,
-    .experience-image {
-        outline-offset: 3px;
-    }
-
-}
-
-
-/* ---------- REDUCED MOTION ---------- */
 
 @media (prefers-reduced-motion: reduce) {
+
     *,
     *::before,
     *::after {
         scroll-behavior: auto !important;
         transition-duration: 0.01ms !important;
-    }
-}
-
-/* =========================================================
-   18. LUXURY BOTANICAL VISUAL ENHANCEMENT
-   YOLI'S LUXE SCENT
-   Decorative layer only – preserves existing layout.
-========================================================= */
-
-/* 1. RICHER PAGE BACKGROUND */
-body {
-    background-image:
-        radial-gradient(ellipse at 5% 10%, rgba(6, 78, 59, 0.09), transparent 30%),
-        radial-gradient(ellipse at 95% 30%, rgba(201, 163, 74, 0.13), transparent 32%),
-        radial-gradient(ellipse at 8% 75%, rgba(6, 78, 59, 0.07), transparent 28%),
-        radial-gradient(ellipse at 90% 90%, rgba(201, 163, 74, 0.10), transparent 30%);
-}
-
-/* 2. BOTANICAL LEAF DECORATIONS */
-.hero,
-.welcome,
-.promotions,
-.categories,
-.experience,
-.closing {
-    position: relative;
-    overflow: hidden;
-}
-
-/* Decorative leaf silhouettes */
-.hero::before,
-.welcome::before,
-.promotions::before,
-.categories::before,
-.experience::before,
-.closing::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    z-index: 2;
-    opacity: 0.38;
-
-    background-image:
-        radial-gradient(ellipse 13px 29px at 8% 18%,
-            rgba(6, 78, 59, 0.35) 0 65%, transparent 70%),
-        radial-gradient(ellipse 11px 25px at 12% 24%,
-            rgba(6, 78, 59, 0.28) 0 65%, transparent 70%),
-        radial-gradient(ellipse 14px 30px at 91% 75%,
-            rgba(6, 78, 59, 0.30) 0 65%, transparent 70%),
-        radial-gradient(ellipse 10px 24px at 87% 82%,
-            rgba(6, 78, 59, 0.25) 0 65%, transparent 70%),
-        radial-gradient(circle at 15% 35%,
-            rgba(201, 163, 74, 0.55) 0 2px, transparent 3px),
-        radial-gradient(circle at 85% 20%,
-            rgba(201, 163, 74, 0.55) 0 2px, transparent 3px);
-
-    background-size: 100% 100%;
-    background-repeat: no-repeat;
-}
-
-/* 3. GOLD BOTANICAL BRANCH DETAILS */
-.hero::after,
-.welcome::after,
-.promotions::after,
-.categories::after,
-.experience::after,
-.closing::after {
-    content: "";
-    position: absolute;
-    top: 8%;
-    right: 3%;
-    width: 115px;
-    height: 150px;
-    opacity: 0.35;
-    pointer-events: none;
-    z-index: 2;
-
-    background:
-        radial-gradient(ellipse 12px 25px at 25% 20%,
-            rgba(201, 163, 74, 0.8) 0 65%, transparent 70%),
-        radial-gradient(ellipse 12px 25px at 55% 35%,
-            rgba(6, 78, 59, 0.65) 0 65%, transparent 70%),
-        radial-gradient(ellipse 12px 25px at 30% 55%,
-            rgba(201, 163, 74, 0.8) 0 65%, transparent 70%),
-        radial-gradient(ellipse 12px 25px at 65% 72%,
-            rgba(6, 78, 59, 0.65) 0 65%, transparent 70%),
-        linear-gradient(125deg, transparent 48%, #C9A34A 49% 50%, transparent 51%);
-
-    transform: rotate(18deg);
-}
-
-/* 4. HERO – MORE LUXURIOUS ATMOSPHERE */
-.hero {
-    background-image:
-        radial-gradient(ellipse at 8% 15%, rgba(201, 163, 74, 0.18), transparent 35%),
-        radial-gradient(ellipse at 90% 85%, rgba(6, 78, 59, 0.12), transparent 40%);
-}
-
-/* Gold decorative edge */
-.hero {
-    border-bottom: 1px solid rgba(201, 163, 74, 0.35);
-}
-
-/* 5. WELCOME SECTION – SOFT BOTANICAL FEEL */
-.welcome {
-    background-image:
-        radial-gradient(ellipse at 0% 50%, rgba(6, 78, 59, 0.10), transparent 35%),
-        radial-gradient(ellipse at 100% 10%, rgba(201, 163, 74, 0.16), transparent 38%);
-}
-
-/* 6. PROMOTIONS – DEEPER LUXURY DETAILS */
-.promotions {
-    background-image:
-        radial-gradient(ellipse at 5% 5%, rgba(201, 163, 74, 0.20), transparent 32%),
-        radial-gradient(ellipse at 95% 95%, rgba(255, 255, 255, 0.09), transparent 35%),
-        linear-gradient(135deg, #064E3B, #032F25);
-}
-
-/* 7. CATEGORIES – BOTANICAL MARBLE EFFECT */
-.categories {
-    background-image:
-        radial-gradient(ellipse at 0% 0%, rgba(6, 78, 59, 0.13), transparent 38%),
-        radial-gradient(ellipse at 100% 100%, rgba(201, 163, 74, 0.20), transparent 38%),
-        linear-gradient(145deg, #F8F4EA, #EEE5D4);
-}
-
-/* 8. EXPERIENCE – CHAMPAGNE GLOW */
-.experience {
-    background-image:
-        radial-gradient(ellipse at 10% 20%, rgba(201, 163, 74, 0.20), transparent 35%),
-        radial-gradient(ellipse at 90% 80%, rgba(6, 78, 59, 0.11), transparent 35%),
-        linear-gradient(135deg, #F5F0E6, #EDE2CE);
-}
-
-/* 9. CLOSING SECTION – EMERALD GARDEN FEEL */
-.closing {
-    background-image:
-        radial-gradient(ellipse at 0% 0%, rgba(201, 163, 74, 0.23), transparent 35%),
-        radial-gradient(ellipse at 100% 100%, rgba(255, 255, 255, 0.10), transparent 35%),
-        linear-gradient(135deg, #064E3B, #022D23);
-}
-
-/* 10. EXTRA GOLD DETAILS AROUND IMAGES */
-.hero img,
-.categories img,
-.promotions img,
-.experience img {
-    border-color: rgba(201, 163, 74, 0.65);
-}
-
-/* 11. DELICATE GOLD ACCENTS */
-section h2 {
-    text-decoration-color: #C9A34A;
-    text-underline-offset: 10px;
-    text-decoration-thickness: 1px;
-}
-
-/* 12. SUBTLE GOLD LIGHT EFFECT */
-section {
-    background-blend-mode: normal;
-}
-
-/* 13. MOBILE DECORATIONS */
-@media (max-width: 768px) {
-    .hero::before,
-    .welcome::before,
-    .promotions::before,
-    .categories::before,
-    .experience::before,
-    .closing::before {
-        opacity: 0.23;
+        animation-duration: 0.01ms !important;
     }
 
-    .hero::after,
-    .welcome::after,
-    .promotions::after,
-    .categories::after,
-    .experience::after,
-    .closing::after {
-        width: 75px;
-        height: 100px;
-        opacity: 0.22;
-    }
 }
-
