@@ -293,7 +293,7 @@ section {
             var(--emerald)
         );
 
-    color: var(--cream);
+    color: var(--emerald-deep);
     overflow: hidden;
     border-bottom: 2px solid var(--gold);
 }
