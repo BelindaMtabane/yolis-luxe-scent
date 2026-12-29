@@ -1,9 +1,9 @@
 
 /* ==========================================
    YOLI'S LUXE SCENT
-   BOLD LUXURY WEBSITE DESIGN
-   Inspired by Prompt 3
+   BOTANICAL LUXURY WEBSITE DESIGN
    Developed by SITEWEB SPARKS
+   Emerald | Gold | Elegant Cream
 ========================================== */
 
 
@@ -237,7 +237,7 @@ section {
     padding: 14px 23px;
 
     border: 1px solid var(--gold);
-    color: var(--cream);
+    color: var(--emerald-dark);
 
     font-size: 0.75rem;
     font-weight: 600;
@@ -267,7 +267,7 @@ section {
 
 /* ==========================================
    6. HERO SECTION
-   BOLD EDITORIAL LAYOUT
+   CHAMPAGNE CREAM AND EMERALD DESIGN
 ========================================== */
 
 .hero {
@@ -282,18 +282,23 @@ section {
 
     background:
         radial-gradient(
-            ellipse at 10% 10%,
-            rgba(201,163,74,0.15),
+            ellipse at 85% 15%,
+            rgba(201,163,74,0.22),
+            transparent 32%
+        ),
+        radial-gradient(
+            ellipse at 5% 90%,
+            rgba(6,78,59,0.12),
             transparent 35%
         ),
         linear-gradient(
-            120deg,
-            var(--emerald-deep),
-            var(--emerald-dark) 60%,
-            var(--emerald)
+            130deg,
+            #F8F2E7,
+            #EDE2CF 55%,
+            #FCFAF6
         );
 
-    color: var(--emerald-deep);
+    color: var(--emerald-dark);
     overflow: hidden;
     border-bottom: 2px solid var(--gold);
 }
@@ -303,7 +308,7 @@ section {
     position: absolute;
     top: 9%;
     left: 45%;
-    color: rgba(224,196,126,0.4);
+    color: rgba(201,163,74,0.55);
     font-size: 3rem;
     pointer-events: none;
 }
@@ -330,11 +335,11 @@ section {
 }
 
 .hero .eyebrow {
-    color: var(--gold-light);
+    color: #A17A2D;
 }
 
 .hero h1 {
-    color: var(--cream);
+    color: var(--emerald-dark);
     font-family: var(--font-heading);
     font-size: clamp(3.5rem, 6vw, 6rem);
     line-height: 1.05;
@@ -342,16 +347,13 @@ section {
     margin-bottom: 22px;
 }
 
-.hero h1 span,
-.welcome h2 span,
-.experience h2 span,
-.closing h2 span {
-    color: var(--gold-light);
+.hero h1 span {
+    color: #A17A2D;
     font-style: italic;
 }
 
 .hero-description {
-    color: rgba(245,240,230,0.83);
+    color: #35483D;
     font-size: 0.9rem;
     max-width: 430px;
     margin-bottom: 30px;
@@ -369,7 +371,7 @@ section {
     align-items: center;
     gap: 12px;
 
-    color: var(--gold-light);
+    color: var(--emerald-dark);
     font-family: var(--font-heading);
     font-style: italic;
     font-size: 0.9rem;
@@ -394,7 +396,9 @@ section {
     padding: 9px;
     border: 1px solid var(--gold);
     background: rgba(245,240,230,0.08);
-    box-shadow: 0 20px 55px rgba(0,0,0,0.25);
+    box-shadow:
+        0 20px 45px rgba(3,56,43,.16),
+        0 0 0 8px rgba(201,163,74,.07);
 }
 
 .image-frame img {
@@ -436,7 +440,7 @@ section {
     font-family: var(--font-heading);
     font-size: 30rem;
 
-    color: rgba(245,240,230,0.035);
+    color: rgba(6,78,59,0.045);
     pointer-events: none;
 }
 
@@ -511,7 +515,6 @@ section {
 
 /* ==========================================
    9. PROMOTIONS
-   SLIDING PRODUCT PROMOTIONS
 ========================================== */
 
 .promotions {
@@ -747,7 +750,6 @@ section {
 
 /* ==========================================
    10. PRODUCT CATEGORIES
-   HORIZONTAL SLIDING COLLECTION
 ========================================== */
 
 .categories {
@@ -771,8 +773,6 @@ section {
 .categories .section-heading h2 {
     color: var(--emerald-dark);
 }
-
-/* Horizontal category slider */
 
 .category-grid {
     display: flex;
@@ -900,7 +900,6 @@ section {
 
 /* ==========================================
    11. BRAND EXPERIENCE
-   EDITORIAL IMAGE AND STORY LAYOUT
 ========================================== */
 
 .experience {
@@ -1135,7 +1134,6 @@ section {
         padding: 75px 7%;
         gap: 5%;
     }
-
 }
 
 
@@ -1196,14 +1194,21 @@ section {
         grid-template-columns: 1fr;
         padding: 55px 7% 75px;
         gap: 45px;
+        color: var(--emerald-dark);
     }
 
     .hero h1 {
         font-size: 3.7rem;
+        color: var(--emerald-dark);
     }
 
     .hero-description {
         font-size: 0.84rem;
+        color: #35483D;
+    }
+
+    .hero-note {
+        color: var(--emerald-dark);
     }
 
     .hero-image {
@@ -1319,7 +1324,6 @@ section {
         flex-direction: column;
         align-items: flex-start;
     }
-
 }
 
 
@@ -1358,7 +1362,6 @@ section {
     .footer-brand {
         grid-column: auto;
     }
-
 }
 
 
@@ -1381,17 +1384,17 @@ button:focus-visible {
         transition-duration: 0.01ms !important;
         animation-duration: 0.01ms !important;
     }
-
 }
 
-/* =========================================================
-   19. BOTANICAL LUXURY VISUAL ENHANCEMENT
+
+/* ==========================================
+   18. BOTANICAL LUXURY VISUAL ENHANCEMENTS
    YOLI'S LUXE SCENT
    Developed by SITEWEB SPARKS
-   Emerald | Gold | Elegant Cream
-========================================================= */
+========================================== */
 
-/* 1. RICHER OVERALL PAGE ATMOSPHERE */
+
+/* Overall page atmosphere */
 
 body {
     background-color: #F5F0E6;
@@ -1401,7 +1404,8 @@ body {
         radial-gradient(ellipse at 10% 85%, rgba(6,78,59,.07), transparent 30%);
 }
 
-/* 2. BOTANICAL PHOTOGRAPHIC DETAILS */
+
+/* Botanical photographic details */
 
 .hero-content::before,
 .experience-content::before,
@@ -1418,7 +1422,9 @@ body {
     z-index: 0;
 }
 
+
 /* Small botanical image beside hero content */
+
 .hero-content::before {
     width: 88px;
     height: 108px;
@@ -1429,7 +1435,9 @@ body {
         url("https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=250&q=80");
 }
 
-/* Botanical image beside the experience text */
+
+/* Botanical image beside experience text */
+
 .experience-content::before {
     width: 95px;
     height: 115px;
@@ -1440,7 +1448,9 @@ body {
         url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=250&q=80");
 }
 
-/* Floral accent in the welcome section */
+
+/* Floral accent in welcome section */
+
 .welcome::before {
     width: 100px;
     height: 100px;
@@ -1451,7 +1461,9 @@ body {
         url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=250&q=80");
 }
 
+
 /* Botanical image near final call to action */
+
 .closing::before {
     width: 95px;
     height: 115px;
@@ -1462,7 +1474,8 @@ body {
         url("https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=250&q=80");
 }
 
-/* 3. DECORATIVE GOLD BOTANICAL DETAILS */
+
+/* Gold botanical details */
 
 .hero,
 .welcome,
@@ -1473,7 +1486,9 @@ body {
     background-repeat: no-repeat;
 }
 
+
 /* Gold leaf-like details around headings */
+
 .section-heading > div {
     position: relative;
 }
@@ -1490,7 +1505,9 @@ body {
     pointer-events: none;
 }
 
-/* Floral accent beside the welcome heading */
+
+/* Floral accent beside welcome heading */
+
 .welcome h2::after {
     content: "✿";
     display: inline-block;
@@ -1500,22 +1517,40 @@ body {
     vertical-align: top;
 }
 
-/* 4. RICHER HERO PRESENTATION */
+
+/* Richer hero presentation */
 
 .hero {
     background-image:
         radial-gradient(ellipse at 85% 15%, rgba(201,163,74,.22), transparent 32%),
         radial-gradient(ellipse at 5% 90%, rgba(6,78,59,.12), transparent 35%),
         linear-gradient(130deg, #F8F2E7, #EDE2CF 55%, #FCFAF6);
+
+    color: var(--emerald-dark);
 }
 
-.image-frame {
-    box-shadow:
-        0 20px 45px rgba(3,56,43,.16),
-        0 0 0 8px rgba(201,163,74,.07);
+.hero h1 {
+    color: var(--emerald-dark);
 }
 
-/* 5. MORE VISUAL DEPTH AROUND PROMOTIONS */
+.hero-description {
+    color: #35483D;
+}
+
+.hero .eyebrow {
+    color: #A17A2D;
+}
+
+.hero-note {
+    color: var(--emerald-dark);
+}
+
+.hero-decoration {
+    color: rgba(6,78,59,0.045);
+}
+
+
+/* More visual depth around promotions */
 
 .promotions {
     background-image:
@@ -1534,11 +1569,11 @@ body {
 }
 
 .promotion-info {
-    background:
-        linear-gradient(145deg, #FCFAF6, #F0E5D3);
+    background: linear-gradient(145deg, #FCFAF6, #F0E5D3);
 }
 
-/* 6. PRODUCT CATEGORY VISUAL ENHANCEMENTS */
+
+/* Product category visual enhancements */
 
 .categories {
     background-image:
@@ -1566,40 +1601,69 @@ body {
     box-shadow: 0 22px 45px rgba(3,56,43,.22);
 }
 
-/* 7. EXPERIENCE SECTION – BOTANICAL CHAMPAGNE */
+
+/* Experience section - botanical champagne */
 
 .experience {
     background-image:
         radial-gradient(ellipse at 0% 15%, rgba(201,163,74,.20), transparent 35%),
         radial-gradient(ellipse at 95% 85%, rgba(6,78,59,.12), transparent 35%),
         linear-gradient(135deg, #EFE4D2, #FCFAF6);
+
+    color: var(--emerald-dark);
+}
+
+.experience-content h2 {
+    color: var(--emerald-dark);
+}
+
+.experience-content h2 span {
+    color: #A17A2D;
+}
+
+.experience-content > p:not(.eyebrow) {
+    color: #35483D;
+}
+
+.experience-content .eyebrow {
+    color: #A17A2D;
+}
+
+.experience-content .text-link {
+    color: var(--emerald-dark);
 }
 
 .experience-image {
     box-shadow: 0 18px 40px rgba(3,56,43,.16);
 }
 
-/* 8. CLOSING SECTION – EMERALD GARDEN */
+
+/* Closing section - emerald garden */
 
 .closing {
     background-image:
         radial-gradient(ellipse at 10% 15%, rgba(201,163,74,.22), transparent 35%),
         radial-gradient(ellipse at 90% 90%, rgba(18,107,80,.55), transparent 40%),
         linear-gradient(135deg, #03382B, #064E3B, #02291F);
+
+    color: var(--cream);
     border-top: 2px solid var(--gold);
     border-bottom: 2px solid var(--gold);
 }
 
-/* 9. MORE DEFINITION AROUND THE FOOTER */
+
+/* Footer definition */
 
 .footer {
     background-image:
         radial-gradient(ellipse at 10% 10%, rgba(201,163,74,.16), transparent 35%),
         linear-gradient(135deg, #02291F, #03382B);
+
     border-top: 3px solid var(--gold);
 }
 
-/* 10. KEEP DECORATIONS BEHIND THE TEXT */
+
+/* Keep decorations behind the text */
 
 .hero-content,
 .experience-content,
@@ -1610,7 +1674,8 @@ body {
     z-index: 1;
 }
 
-/* 11. RESPONSIVE BOTANICAL DETAILS */
+
+/* Responsive botanical details */
 
 @media (max-width: 760px) {
 
@@ -1653,13 +1718,23 @@ body {
     .welcome h2::after {
         font-size: .85rem;
     }
+
 }
 
-/* 12. ACCESSIBILITY */
+
+/* Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
+
     .category-card,
     .promotion-image img {
         transition: none !important;
     }
+
 }
+
+
+/* ==========================================
+   END OF YOLI'S LUXE SCENT STYLESHEET
+   Developed by SITEWEB SPARKS
+========================================== */
