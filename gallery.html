@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description" content="Discover Yoli's Luxe Scent, your destination for captivating fragrances, beauty essentials and everyday luxuries.">
-
     <meta name="theme-color" content="#064E3B">
 
     <title>Yoli's Luxe Scent | Gallery</title>
@@ -41,6 +40,102 @@
             font-family: 'DM Sans', sans-serif;
         }
 
+        /* =========================================
+           MOBILE NAVIGATION FIX
+        ========================================= */
+
+        .gallery-page .header {
+            position: relative;
+            z-index: 1000;
+        }
+
+        .gallery-page .menu-toggle {
+            display: none;
+            cursor: pointer;
+            position: relative;
+            z-index: 1002;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            line-height: 1;
+            background: transparent;
+            border: none;
+            color: var(--gallery-green);
+            padding: 10px;
+        }
+
+        @media (max-width: 900px) {
+
+            .gallery-page .header {
+                position: relative;
+                z-index: 1000;
+            }
+
+            .gallery-page .menu-toggle {
+                display: flex !important;
+                margin-left: auto;
+            }
+
+            .gallery-page .header .navigation {
+                display: none !important;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                width: 100%;
+                box-sizing: border-box;
+                flex-direction: column;
+                align-items: stretch;
+                justify-content: flex-start;
+                gap: 0;
+                padding: 12px 22px 22px;
+                background: var(--gallery-white);
+                box-shadow: 0 12px 22px rgba(3, 56, 43, 0.14);
+                border-top: 1px solid rgba(201, 163, 74, 0.3);
+                z-index: 1001;
+                max-height: calc(100vh - 80px);
+                overflow-y: auto;
+            }
+
+            .gallery-page .header .navigation.active {
+                display: flex !important;
+            }
+
+            .gallery-page .header .navigation a {
+                display: block;
+                width: 100%;
+                box-sizing: border-box;
+                padding: 15px 10px;
+                text-decoration: none;
+                border-bottom: 1px solid rgba(6, 78, 59, 0.09);
+                color: var(--gallery-green);
+            }
+
+            .gallery-page .header .navigation a:last-child {
+                border-bottom: none;
+            }
+
+            .gallery-page .header .navigation a.active {
+                color: var(--gallery-gold);
+            }
+
+            .gallery-page .header-button {
+                display: none !important;
+            }
+        }
+
+        @media (min-width: 901px) {
+
+            .gallery-page .header .navigation {
+                display: flex !important;
+            }
+
+            .gallery-page .menu-toggle {
+                display: none !important;
+            }
+
+        }
+
         /* HERO */
 
         .gallery-hero {
@@ -52,7 +147,6 @@
             justify-content: center;
             text-align: center;
             overflow: hidden;
-
             background:
                 linear-gradient(
                     rgba(3, 56, 43, 0.79),
@@ -508,9 +602,10 @@
             overflow: hidden;
         }
 
-        /* RESPONSIVE DESIGN */
+        /* RESPONSIVE GALLERY */
 
         @media (max-width: 900px) {
+
             .gallery-grid {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
                 gap: 18px;
@@ -527,9 +622,11 @@
             .lightbox-next {
                 right: 5px;
             }
+
         }
 
         @media (max-width: 600px) {
+
             .gallery-hero {
                 min-height: 390px;
                 padding: 75px 7%;
@@ -617,16 +714,20 @@
             .lightbox-caption {
                 font-size: 18px;
             }
+
         }
 
         @media (prefers-reduced-motion: reduce) {
+
             .gallery-card,
             .gallery-card img,
             .gallery-card-overlay,
             .gallery-filter {
                 transition: none;
             }
+
         }
+
     </style>
 </head>
 
@@ -639,7 +740,7 @@
     </div>
 
 
-    <!-- CORRECT WEBSITE HEADER -->
+    <!-- HEADER -->
 
     <header class="header">
 
@@ -660,7 +761,8 @@
             Explore Our Collection
         </a>
 
-        <button class="menu-toggle"
+        <button type="button"
+                class="menu-toggle"
                 id="menuToggle"
                 aria-label="Open navigation menu"
                 aria-expanded="false"
@@ -1079,13 +1181,11 @@
     </div>
 
 
-    <!-- CORRECT WEBSITE FOOTER -->
+    <!-- FOOTER -->
 
     <footer class="footer">
 
         <div class="footer-content">
-
-            <!-- BRAND INFORMATION -->
 
             <div class="footer-brand">
 
@@ -1108,8 +1208,6 @@
             </div>
 
 
-            <!-- MAIN LINKS -->
-
             <div class="footer-links">
 
                 <h3>Explore</h3>
@@ -1123,8 +1221,6 @@
             </div>
 
 
-            <!-- DISCOVER LINKS -->
-
             <div class="footer-links">
 
                 <h3>Discover</h3>
@@ -1137,8 +1233,6 @@
 
         </div>
 
-
-        <!-- FOOTER BOTTOM -->
 
         <div class="footer-bottom">
 
@@ -1160,17 +1254,16 @@
 
 
     <!-- =========================================
-         GALLERY JAVASCRIPT
+         JAVASCRIPT
     ========================================== -->
 
     <script>
         document.addEventListener("DOMContentLoaded", function () {
 
-            /* =====================================
-               AUTOMATIC COPYRIGHT YEAR
-            ===================================== */
+            /* COPYRIGHT YEAR */
 
-            const yearElement = document.getElementById("galleryYear");
+            const yearElement =
+                document.getElementById("galleryYear");
 
             if (yearElement) {
                 yearElement.textContent = new Date().getFullYear();
@@ -1178,7 +1271,7 @@
 
 
             /* =====================================
-               MOBILE NAVIGATION
+               MOBILE MENU
             ===================================== */
 
             const menuToggle =
@@ -1187,43 +1280,105 @@
             const mainNavigation =
                 document.getElementById("mainNavigation");
 
+            function closeMenu() {
+
+                if (!menuToggle || !mainNavigation) return;
+
+                mainNavigation.classList.remove("active");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+
+                menuToggle.setAttribute(
+                    "aria-label",
+                    "Open navigation menu"
+                );
+
+                menuToggle.textContent = "☰";
+
+            }
+
+
+            function openMenu() {
+
+                if (!menuToggle || !mainNavigation) return;
+
+                mainNavigation.classList.add("active");
+
+                menuToggle.setAttribute("aria-expanded", "true");
+
+                menuToggle.setAttribute(
+                    "aria-label",
+                    "Close navigation menu"
+                );
+
+                menuToggle.textContent = "✕";
+
+            }
+
+
             if (menuToggle && mainNavigation) {
 
-                menuToggle.addEventListener("click", function () {
+                menuToggle.addEventListener("click", function(event) {
+
+                    event.preventDefault();
+
+                    event.stopPropagation();
 
                     const isOpen =
-                        mainNavigation.classList.toggle("active");
+                        mainNavigation.classList.contains("active");
 
-                    menuToggle.setAttribute(
-                        "aria-expanded",
-                        String(isOpen)
-                    );
-
-                    menuToggle.setAttribute(
-                        "aria-label",
-                        isOpen
-                            ? "Close navigation menu"
-                            : "Open navigation menu"
-                    );
+                    if (isOpen) {
+                        closeMenu();
+                    } else {
+                        openMenu();
+                    }
 
                 });
 
-                // Close the menu after selecting a page.
+
+                // Close after choosing a navigation link.
 
                 mainNavigation.querySelectorAll("a").forEach(link => {
 
-                    link.addEventListener("click", function () {
-
-                        mainNavigation.classList.remove("active");
-
-                        menuToggle.setAttribute("aria-expanded", "false");
-
-                        menuToggle.setAttribute(
-                            "aria-label",
-                            "Open navigation menu"
-                        );
-
+                    link.addEventListener("click", function() {
+                        closeMenu();
                     });
+
+                });
+
+
+                // Close when clicking outside the header menu.
+
+                document.addEventListener("click", function(event) {
+
+                    const clickedInsideHeader =
+                        event.target.closest(".header");
+
+                    if (!clickedInsideHeader) {
+                        closeMenu();
+                    }
+
+                });
+
+
+                // Close menu with Escape.
+
+                document.addEventListener("keydown", function(event) {
+
+                    if (event.key === "Escape") {
+                        closeMenu();
+                    }
+
+                });
+
+
+                // Reset navigation when returning to desktop size.
+
+                window.addEventListener("resize", function() {
+
+                    if (window.innerWidth > 900) {
+                        closeMenu();
+                    }
 
                 });
 
@@ -1242,11 +1397,9 @@
 
             filterButtons.forEach(button => {
 
-                button.addEventListener("click", function () {
+                button.addEventListener("click", function() {
 
                     const selectedCategory = this.dataset.filter;
-
-                    // Update active button.
 
                     filterButtons.forEach(btn => {
 
@@ -1259,9 +1412,6 @@
                     this.classList.add("active");
 
                     this.setAttribute("aria-pressed", "true");
-
-
-                    // Show only images belonging to the selected category.
 
                     galleryCards.forEach(card => {
 
@@ -1281,7 +1431,7 @@
 
 
             /* =====================================
-               LIGHTBOX ELEMENTS
+               LIGHTBOX
             ===================================== */
 
             const lightbox =
@@ -1310,18 +1460,12 @@
             let previouslyFocusedElement = null;
 
 
-            // Only use cards that are currently visible.
-
             function getVisibleCards() {
 
                 return galleryCards.filter(card => !card.hidden);
 
             }
 
-
-            /* =====================================
-               DISPLAY LIGHTBOX IMAGE
-            ===================================== */
 
             function showImage(index) {
 
@@ -1334,8 +1478,7 @@
 
                 const selectedCard = cards[currentIndex];
 
-                const image =
-                    selectedCard.querySelector("img");
+                const image = selectedCard.querySelector("img");
 
                 if (!image) return;
 
@@ -1351,10 +1494,6 @@
 
             }
 
-
-            /* =====================================
-               OPEN LIGHTBOX
-            ===================================== */
 
             function openLightbox(card) {
 
@@ -1379,10 +1518,6 @@
             }
 
 
-            /* =====================================
-               CLOSE LIGHTBOX
-            ===================================== */
-
             function closeLightbox() {
 
                 lightbox.classList.remove("open");
@@ -1393,26 +1528,17 @@
 
                 lightboxImage.src = "";
 
-                if (
-                    previouslyFocusedElement &&
-                    typeof previouslyFocusedElement.focus === "function"
-                ) {
+                if (previouslyFocusedElement) {
                     previouslyFocusedElement.focus();
                 }
 
             }
 
 
-            /* =====================================
-               GALLERY CARD EVENTS
-            ===================================== */
-
             galleryCards.forEach(card => {
 
-                card.addEventListener("click", function () {
-
+                card.addEventListener("click", function() {
                     openLightbox(this);
-
                 });
 
                 card.addEventListener("keydown", function(event) {
@@ -1432,10 +1558,6 @@
 
             });
 
-
-            /* =====================================
-               LIGHTBOX BUTTON EVENTS
-            ===================================== */
 
             closeButton.addEventListener(
                 "click",
@@ -1457,33 +1579,21 @@
             });
 
 
-            /* =====================================
-               CLOSE WHEN CLICKING OUTSIDE IMAGE
-            ===================================== */
-
             lightbox.addEventListener("click", function(event) {
 
                 if (event.target === lightbox) {
-
                     closeLightbox();
-
                 }
 
             });
 
-
-            /* =====================================
-               KEYBOARD CONTROLS
-            ===================================== */
 
             document.addEventListener("keydown", function(event) {
 
                 if (!lightbox.classList.contains("open")) return;
 
                 if (event.key === "Escape") {
-
                     closeLightbox();
-
                 }
 
                 if (event.key === "ArrowRight") {
@@ -1509,3 +1619,4 @@
 
 </body>
 </html>
+
