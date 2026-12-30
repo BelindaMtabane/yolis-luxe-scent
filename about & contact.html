@@ -1,0 +1,1521 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Get to know Yoli's Luxe Scent. Discover our story, our passion for beauty and fragrance, and get in touch with us.">
+    <meta name="theme-color" content="#064E3B">
+
+    <title>About & Contact | Yoli's Luxe Scent</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* =========================================
+           YOLI'S LUXE SCENT - ABOUT & CONTACT
+           Developed by SITEWEB SPARKS
+        ========================================= */
+
+        :root {
+            --about-green: #064E3B;
+            --about-dark: #03382B;
+            --about-light-green: #126B50;
+            --about-gold: #C9A34A;
+            --about-light-gold: #E0C47E;
+            --about-cream: #F5F0E6;
+            --about-white: #FCFAF6;
+            --about-text: #35483D;
+        }
+
+        body {
+            background: var(--about-white);
+            color: var(--about-text);
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        /* =========================================
+           MOBILE NAVIGATION
+        ========================================= */
+
+        .about-page .header {
+            position: relative;
+            z-index: 1000;
+        }
+
+        .about-page .menu-toggle {
+            display: none;
+            cursor: pointer;
+            position: relative;
+            z-index: 1002;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            line-height: 1;
+            background: transparent;
+            border: none;
+            color: var(--about-light-gold);
+            padding: 10px;
+        }
+
+        @media (max-width: 900px) {
+
+            .about-page .header {
+                position: relative;
+                z-index: 1000;
+            }
+
+            .about-page .menu-toggle {
+                display: flex !important;
+                margin-left: auto;
+            }
+
+            .about-page .header .navigation {
+                display: none !important;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                width: 100%;
+                box-sizing: border-box;
+                flex-direction: column;
+                align-items: stretch;
+                justify-content: flex-start;
+                gap: 0;
+                padding: 12px 22px 22px;
+                background: var(--about-green);
+                box-shadow: 0 12px 22px rgba(3, 56, 43, 0.14);
+                border-top: 1px solid rgba(201, 163, 74, 0.3);
+                z-index: 1001;
+                max-height: calc(100vh - 80px);
+                overflow-y: auto;
+            }
+
+            .about-page .header .navigation.active {
+                display: flex !important;
+            }
+
+            .about-page .header .navigation a {
+                display: block;
+                width: 100%;
+                box-sizing: border-box;
+                padding: 15px 10px;
+                text-decoration: none;
+                border-bottom: 1px solid rgba(255,255,255,0.12);
+                color: var(--about-white);
+            }
+
+            .about-page .header .navigation a:last-child {
+                border-bottom: none;
+            }
+
+            .about-page .header .navigation a.active {
+                color: var(--about-light-gold);
+            }
+
+            .about-page .header-button {
+                display: none !important;
+            }
+        }
+
+        @media (min-width: 901px) {
+
+            .about-page .header .navigation {
+                display: flex !important;
+            }
+
+            .about-page .menu-toggle {
+                display: none !important;
+            }
+        }
+
+        /* =========================================
+           HERO
+        ========================================= */
+
+        .about-hero {
+            position: relative;
+            min-height: 460px;
+            padding: 100px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    rgba(3, 56, 43, 0.80),
+                    rgba(3, 56, 43, 0.87)
+                ),
+                url("https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=2000&q=85")
+                center/cover no-repeat;
+        }
+
+        .about-hero::before,
+        .about-hero::after {
+            content: "✧";
+            position: absolute;
+            color: var(--about-light-gold);
+            opacity: 0.65;
+            font-size: 100px;
+            pointer-events: none;
+        }
+
+        .about-hero::before {
+            top: 35px;
+            left: 9%;
+        }
+
+        .about-hero::after {
+            bottom: 20px;
+            right: 9%;
+        }
+
+        .about-hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+        }
+
+        .about-eyebrow {
+            color: var(--about-light-gold);
+            font-size: 12px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        .about-hero h1 {
+            color: #fffaf0;
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(42px, 6vw, 76px);
+            font-weight: 500;
+            line-height: 1.15;
+            margin-bottom: 22px;
+        }
+
+        .about-hero h1 span {
+            color: var(--about-light-gold);
+            font-style: italic;
+        }
+
+        .about-hero p {
+            color: #f4eee1;
+            font-size: 16px;
+            line-height: 1.9;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+
+        .about-decoration {
+            width: 80px;
+            height: 2px;
+            background: var(--about-gold);
+            margin: 28px auto 0;
+        }
+
+        /* =========================================
+           INTRODUCTION
+        ========================================= */
+
+        .about-intro {
+            padding: 85px 8% 75px;
+            text-align: center;
+            background:
+                radial-gradient(
+                    circle at 5% 20%,
+                    rgba(201, 163, 74, 0.10),
+                    transparent 25%
+                ),
+                var(--about-cream);
+        }
+
+        .about-intro h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--about-green);
+            font-size: clamp(30px, 4vw, 45px);
+            font-weight: 500;
+            margin-bottom: 18px;
+        }
+
+        .about-small-line {
+            width: 55px;
+            height: 2px;
+            background: var(--about-gold);
+            margin: 22px auto;
+        }
+
+        .about-intro p {
+            max-width: 720px;
+            margin: auto;
+            color: #58665b;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        /* =========================================
+           OUR STORY
+        ========================================= */
+
+        .about-story {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: stretch;
+            background: var(--about-white);
+        }
+
+        .about-story-image {
+            min-height: 530px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .about-story-image img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        .about-story-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 75px 12%;
+        }
+
+        .about-section-label {
+            color: #9B772D;
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .about-story-content h2 {
+            color: var(--about-green);
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(32px, 4vw, 48px);
+            font-weight: 500;
+            line-height: 1.25;
+            margin-bottom: 22px;
+        }
+
+        .about-story-content p {
+            color: #59665c;
+            font-size: 14px;
+            line-height: 1.95;
+            margin-bottom: 17px;
+        }
+
+        /* =========================================
+           BRAND VALUES
+        ========================================= */
+
+        .about-values {
+            padding: 90px 7%;
+            background: var(--about-cream);
+            text-align: center;
+        }
+
+        .about-values-heading {
+            max-width: 700px;
+            margin: 0 auto 45px;
+        }
+
+        .about-values-heading h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--about-green);
+            font-size: clamp(32px, 4vw, 46px);
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .about-values-heading p {
+            color: #68756b;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .about-values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .about-value-card {
+            background: var(--about-white);
+            padding: 40px 28px;
+            border: 1px solid rgba(201, 163, 74, 0.25);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .about-value-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px rgba(3, 56, 43, 0.09);
+        }
+
+        .about-value-icon {
+            width: 65px;
+            height: 65px;
+            margin: 0 auto 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--about-gold);
+            border-radius: 50%;
+            color: var(--about-green);
+            font-size: 27px;
+        }
+
+        .about-value-card h3 {
+            color: var(--about-green);
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            font-weight: 500;
+            margin-bottom: 13px;
+        }
+
+        .about-value-card p {
+            color: #68756b;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        /* =========================================
+           BRAND PROMISE
+        ========================================= */
+
+        .about-promise {
+            position: relative;
+            padding: 90px 8%;
+            text-align: center;
+            overflow: hidden;
+            background:
+                radial-gradient(
+                    circle at 90% 10%,
+                    rgba(201, 163, 74, 0.14),
+                    transparent 30%
+                ),
+                var(--about-dark);
+        }
+
+        .about-promise h2 {
+            color: #fffaf0;
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(34px, 5vw, 53px);
+            font-weight: 500;
+            margin-bottom: 18px;
+        }
+
+        .about-promise h2 span {
+            color: var(--about-light-gold);
+            font-style: italic;
+        }
+
+        .about-promise p {
+            color: #e8e3d7;
+            font-size: 14px;
+            line-height: 1.9;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        /* =========================================
+           CONTACT SECTION
+        ========================================= */
+
+        .contact-section {
+            padding: 90px 7%;
+            background: var(--about-white);
+        }
+
+        .contact-heading {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .contact-heading h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--about-green);
+            font-size: clamp(34px, 4vw, 48px);
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .contact-heading p {
+            color: #68756b;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            gap: 45px;
+            max-width: 1200px;
+            margin: auto;
+            align-items: start;
+        }
+
+        .contact-details {
+            background: var(--about-green);
+            padding: 45px 38px;
+            color: var(--about-white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-details::after {
+            content: "✧";
+            position: absolute;
+            right: 15px;
+            bottom: 0;
+            font-size: 115px;
+            color: var(--about-light-gold);
+            opacity: 0.13;
+            pointer-events: none;
+        }
+
+        .contact-details h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--about-light-gold);
+            font-size: 29px;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .contact-details > p {
+            color: #e8e3d7;
+            font-size: 13px;
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+        .contact-detail-item {
+            position: relative;
+            z-index: 1;
+            margin-bottom: 24px;
+        }
+
+        .contact-detail-item h4 {
+            color: var(--about-light-gold);
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 7px;
+        }
+
+        .contact-detail-item p,
+        .contact-detail-item a {
+            color: var(--about-white);
+            font-size: 14px;
+            line-height: 1.8;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-detail-item a:hover {
+            color: var(--about-light-gold);
+        }
+
+        .contact-social-note {
+            border-top: 1px solid rgba(224,196,126,0.35);
+            padding-top: 22px;
+            margin-top: 30px;
+            color: #e8e3d7;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        /* CONTACT FORM */
+
+        .contact-form-wrapper {
+            background: var(--about-cream);
+            padding: 45px;
+        }
+
+        .contact-form-wrapper h3 {
+            color: var(--about-green);
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .contact-form-wrapper > p {
+            color: #68756b;
+            font-size: 13px;
+            line-height: 1.8;
+            margin-bottom: 28px;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .contact-form label {
+            display: block;
+            color: var(--about-green);
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .contact-form input,
+        .contact-form textarea,
+        .contact-form select {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 14px 15px;
+            border: 1px solid rgba(6, 78, 59, 0.20);
+            background: var(--about-white);
+            color: var(--about-text);
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            outline: none;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus,
+        .contact-form select:focus {
+            border-color: var(--about-gold);
+            box-shadow: 0 0 0 3px rgba(201, 163, 74, 0.13);
+        }
+
+        .contact-form textarea {
+            min-height: 145px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            align-self: flex-start;
+            padding: 15px 30px;
+            border: 1px solid var(--about-green);
+            background: var(--about-green);
+            color: white;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background: var(--about-gold);
+            border-color: var(--about-gold);
+            color: var(--about-dark);
+        }
+
+        .contact-form-note {
+            color: #68756b;
+            font-size: 11px;
+            line-height: 1.7;
+            margin-top: 5px;
+        }
+
+        /* =========================================
+           CONTACT CALL TO ACTION
+        ========================================= */
+
+        .about-contact-banner {
+            padding: 65px 7%;
+            text-align: center;
+            background: var(--about-cream);
+        }
+
+        .about-contact-banner h2 {
+            color: var(--about-green);
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 4vw, 42px);
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .about-contact-banner p {
+            color: #68756b;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .about-shop-link {
+            display: inline-block;
+            background: var(--about-green);
+            color: white;
+            text-decoration: none;
+            padding: 15px 28px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            border: 1px solid var(--about-green);
+            transition: all 0.3s ease;
+        }
+
+        .about-shop-link:hover {
+            background: var(--about-gold);
+            border-color: var(--about-gold);
+            color: var(--about-dark);
+        }
+
+        /* =========================================
+           RESPONSIVE
+        ========================================= */
+
+        @media (max-width: 900px) {
+
+            .about-story {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .about-story-content {
+                padding: 45px 8%;
+            }
+
+            .about-values-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .contact-layout {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .contact-details {
+                padding: 38px;
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            .about-hero {
+                min-height: 390px;
+                padding: 75px 7%;
+            }
+
+            .about-hero h1 {
+                font-size: 43px;
+            }
+
+            .about-hero p {
+                font-size: 14px;
+            }
+
+            .about-intro {
+                padding: 65px 7%;
+            }
+
+            .about-story {
+                grid-template-columns: 1fr;
+            }
+
+            .about-story-image {
+                min-height: 330px;
+                height: 330px;
+            }
+
+            .about-story-content {
+                padding: 50px 8%;
+            }
+
+            .about-values {
+                padding: 70px 6%;
+            }
+
+            .about-values-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .about-value-card {
+                padding: 32px 25px;
+            }
+
+            .about-promise {
+                padding: 70px 7%;
+            }
+
+            .contact-section {
+                padding: 70px 6%;
+            }
+
+            .contact-details {
+                padding: 32px 25px;
+            }
+
+            .contact-form-wrapper {
+                padding: 30px 22px;
+            }
+
+            .contact-form button {
+                width: 100%;
+                text-align: center;
+            }
+
+            .about-contact-banner {
+                padding: 55px 7%;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .about-value-card,
+            .about-shop-link,
+            .contact-form input,
+            .contact-form textarea,
+            .contact-form select,
+            .contact-form button {
+                transition: none;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body class="about-page">
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement">
+        Where individuality meets elegance. Welcome to Yoli's Luxe Scent.
+    </div>
+
+
+    <!-- HEADER: SAME AS GALLERY, ABOUT & CONTACT ACTIVE -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <span class="logo-main">YOLI'S</span>
+            <span class="logo-sub">LUXE SCENT</span>
+        </a>
+
+        <nav class="navigation" id="mainNavigation">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about & contact.html" class="active" aria-current="page">About & Contact</a>
+        </nav>
+
+        <a href="shop.html" class="header-button">
+            Explore Our Collection
+        </a>
+
+        <button type="button"
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="mainNavigation">
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="about-hero">
+
+        <div class="about-hero-content">
+
+            <div class="about-eyebrow">
+                Welcome to Yoli's Luxe Scent
+            </div>
+
+            <h1>
+                A Little More
+                <span>About Us.</span>
+            </h1>
+
+            <p>
+                Discover the story behind our passion for fragrance,
+                beauty and everyday luxury. We believe that the
+                little details can make every day feel special.
+            </p>
+
+            <div class="about-decoration"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="about-intro">
+
+        <h2>Elegance in Every Detail</h2>
+
+        <div class="about-small-line"></div>
+
+        <p>
+            At Yoli's Luxe Scent, we celebrate individuality,
+            personal style and the joy of discovering something
+            beautiful. Our goal is to bring together distinctive
+            fragrances, beauty essentials and little luxuries
+            that make everyday routines feel more special.
+        </p>
+
+    </section>
+
+
+    <!-- OUR STORY -->
+
+    <section class="about-story">
+
+        <div class="about-story-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1200&q=85"
+                alt="Beautifully arranged beauty and skincare products"
+                loading="lazy">
+
+        </div>
+
+        <div class="about-story-content">
+
+            <div class="about-section-label">
+                Our Story
+            </div>
+
+            <h2>
+                A Passion for Beauty, Fragrance & Individuality.
+            </h2>
+
+            <p>
+                Yoli's Luxe Scent was created from a love of
+                fragrance, beauty and the special feeling that
+                comes from finding something that reflects your
+                personality.
+            </p>
+
+            <p>
+                We believe luxury does not always have to be
+                complicated. Sometimes, it is found in your
+                favourite scent, a thoughtful detail or a small
+                moment of self-care.
+            </p>
+
+            <p>
+                As a growing business, we are excited to bring
+                beautiful finds and everyday luxuries closer
+                to you, while building a brand centred on
+                individuality and elegance.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- OUR VALUES -->
+
+    <section class="about-values">
+
+        <div class="about-values-heading">
+
+            <div class="about-section-label">
+                What Matters to Us
+            </div>
+
+            <h2>Our Little Touch of Luxury</h2>
+
+            <p>
+                Everything we do is inspired by the beauty of
+                personal expression and the little things that
+                make life feel special.
+            </p>
+
+            <div class="about-small-line"></div>
+
+        </div>
+
+
+        <div class="about-values-grid">
+
+            <div class="about-value-card">
+
+                <div class="about-value-icon">✧</div>
+
+                <h3>Individuality</h3>
+
+                <p>
+                    We celebrate your unique style and believe
+                    that the best kind of beauty is the kind
+                    that feels like you.
+                </p>
+
+            </div>
+
+
+            <div class="about-value-card">
+
+                <div class="about-value-icon">❀</div>
+
+                <h3>Everyday Elegance</h3>
+
+                <p>
+                    We believe that a little luxury can turn
+                    an ordinary day into something memorable.
+                </p>
+
+            </div>
+
+
+            <div class="about-value-card">
+
+                <div class="about-value-icon">♡</div>
+
+                <h3>Personal Care</h3>
+
+                <p>
+                    We appreciate the little moments of self-care
+                    that help you feel confident, refreshed
+                    and appreciated.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BRAND PROMISE -->
+
+    <section class="about-promise">
+
+        <h2>
+            Your Style.
+            <span>Your Scent.</span>
+            Your Story.
+        </h2>
+
+        <p>
+            Whether you are discovering a new fragrance,
+            finding a beauty favourite or treating yourself
+            to something special, we hope you find a little
+            piece of everyday luxury with us.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT INTRODUCTION -->
+
+    <section class="contact-section" id="contact">
+
+        <div class="contact-heading">
+
+            <div class="about-section-label">
+                We'd Love to Hear From You
+            </div>
+
+            <h2>Let's Get in Touch</h2>
+
+            <p>
+                Have a question about our products, an order
+                or something else? Send us a message.
+                We'd be happy to hear from you.
+            </p>
+
+            <div class="about-small-line"></div>
+
+        </div>
+
+
+        <div class="contact-layout">
+
+
+            <!-- CONTACT DETAILS -->
+
+            <div class="contact-details">
+
+                <h3>Contact Us</h3>
+
+                <p>
+                    We're here to help with your questions
+                    and enquiries. Reach out using the
+                    contact details below.
+                </p>
+
+
+                <div class="contact-detail-item">
+
+                    <h4>Email</h4>
+
+                    <!-- Replace with the client's real email -->
+                    <p>
+                        <a href="mailto:YOUR_EMAIL@example.com">
+                            YOUR_EMAIL@example.com
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <div class="contact-detail-item">
+
+                    <h4>WhatsApp</h4>
+
+                    <!-- Replace with the client's real WhatsApp number -->
+                    <p>
+                        <a href="https://wa.me/27XXXXXXXXX"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Chat with us on WhatsApp
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <div class="contact-detail-item">
+
+                    <h4>Orders & Enquiries</h4>
+
+                    <p>
+                        Contact us for product questions,
+                        order enquiries and assistance.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-social-note">
+
+                    Thank you for supporting a growing business.
+                    We appreciate every visit, message and order.
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+
+            <div class="contact-form-wrapper">
+
+                <h3>Send Us a Message</h3>
+
+                <p>
+                    Fill in the details below and your email
+                    application will open with your message
+                    ready to send.
+                </p>
+
+
+                <form class="contact-form" id="contactForm">
+
+                    <div>
+
+                        <label for="contactName">
+                            Your Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="contactName"
+                            name="name"
+                            placeholder="Enter your name"
+                            required>
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="contactEmail">
+                            Your Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            name="email"
+                            placeholder="Enter your email address"
+                            required>
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="contactSubject">
+                            Subject
+                        </label>
+
+                        <select
+                            id="contactSubject"
+                            name="subject"
+                            required>
+
+                            <option value="" disabled selected>
+                                Select an enquiry type
+                            </option>
+
+                            <option value="Product Enquiry">
+                                Product Enquiry
+                            </option>
+
+                            <option value="Order Enquiry">
+                                Order Enquiry
+                            </option>
+
+                            <option value="General Question">
+                                General Question
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="contactMessage">
+                            Your Message
+                        </label>
+
+                        <textarea
+                            id="contactMessage"
+                            name="message"
+                            placeholder="How can we help you?"
+                            required></textarea>
+
+                    </div>
+
+
+                    <button type="submit">
+                        Prepare Email Message
+                    </button>
+
+                    <p class="contact-form-note">
+                        Your message will be prepared in your
+                        default email application. You can
+                        review it before sending.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHOP CALL TO ACTION -->
+
+    <section class="about-contact-banner">
+
+        <h2>Discover Something Beautiful.</h2>
+
+        <p>
+            Explore our collection and find a little luxury
+            to make your everyday moments special.
+        </p>
+
+        <a href="shop.html" class="about-shop-link">
+            Explore Our Collection
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER: SAME AS GALLERY -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    YOLI'S LUXE SCENT
+                </a>
+
+                <p>
+                    Elegance in Every Detail.
+                </p>
+
+                <p class="footer-description">
+                    A growing business inspired by a passion
+                    for fragrance, beauty and individuality.
+                    Bringing distinctive finds and everyday
+                    luxuries closer to you.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Explore</h3>
+
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about & contact.html">About & Contact</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="checkout.html">Checkout</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Discover</h3>
+
+                <a href="shop.html">Our Products</a>
+                <a href="gallery.html">Our Gallery</a>
+                <a href="about & contact.html">Get in Touch</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="aboutYear"></span>
+                Yoli's Luxe Scent. All rights reserved.
+            </p>
+
+            <p class="developer-credit">
+                Website designed & developed by
+                <a href="#" rel="noopener noreferrer">
+                    SITEWEB SPARKS
+                </a>
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            /* =====================================
+               COPYRIGHT YEAR
+            ===================================== */
+
+            const yearElement =
+                document.getElementById("aboutYear");
+
+            if (yearElement) {
+                yearElement.textContent = new Date().getFullYear();
+            }
+
+
+            /* =====================================
+               MOBILE NAVIGATION
+            ===================================== */
+
+            const menuToggle =
+                document.getElementById("menuToggle");
+
+            const mainNavigation =
+                document.getElementById("mainNavigation");
+
+
+            function closeMenu() {
+
+                if (!menuToggle || !mainNavigation) return;
+
+                mainNavigation.classList.remove("active");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+
+                menuToggle.setAttribute(
+                    "aria-label",
+                    "Open navigation menu"
+                );
+
+                menuToggle.textContent = "☰";
+
+            }
+
+
+            function openMenu() {
+
+                if (!menuToggle || !mainNavigation) return;
+
+                mainNavigation.classList.add("active");
+
+                menuToggle.setAttribute("aria-expanded", "true");
+
+                menuToggle.setAttribute(
+                    "aria-label",
+                    "Close navigation menu"
+                );
+
+                menuToggle.textContent = "✕";
+
+            }
+
+
+            if (menuToggle && mainNavigation) {
+
+                menuToggle.addEventListener("click", function(event) {
+
+                    event.preventDefault();
+                    event.stopPropagation();
+
+                    const isOpen =
+                        mainNavigation.classList.contains("active");
+
+                    if (isOpen) {
+                        closeMenu();
+                    } else {
+                        openMenu();
+                    }
+
+                });
+
+
+                // Close menu after selecting a link.
+
+                mainNavigation.querySelectorAll("a").forEach(link => {
+
+                    link.addEventListener("click", closeMenu);
+
+                });
+
+
+                // Close menu when clicking outside the header.
+
+                document.addEventListener("click", function(event) {
+
+                    if (!event.target.closest(".header")) {
+                        closeMenu();
+                    }
+
+                });
+
+
+                // Close menu with Escape.
+
+                document.addEventListener("keydown", function(event) {
+
+                    if (event.key === "Escape") {
+                        closeMenu();
+                    }
+
+                });
+
+
+                // Reset menu when switching to desktop.
+
+                window.addEventListener("resize", function() {
+
+                    if (window.innerWidth > 900) {
+                        closeMenu();
+                    }
+
+                });
+
+            }
+
+
+            /* =====================================
+               CONTACT FORM
+            ===================================== */
+
+            const contactForm =
+                document.getElementById("contactForm");
+
+            if (contactForm) {
+
+                contactForm.addEventListener("submit", function(event) {
+
+                    event.preventDefault();
+
+                    if (!contactForm.reportValidity()) {
+                        return;
+                    }
+
+                    const name =
+                        document.getElementById("contactName").value.trim();
+
+                    const email =
+                        document.getElementById("contactEmail").value.trim();
+
+                    const subject =
+                        document.getElementById("contactSubject").value;
+
+                    const message =
+                        document.getElementById("contactMessage").value.trim();
+
+
+                    /*
+                       IMPORTANT:
+                       Replace this with the client's real email address.
+                    */
+
+                    const businessEmail =
+                        "YOUR_EMAIL@example.com";
+
+
+                    const emailSubject =
+                        encodeURIComponent("Website Enquiry: " + subject);
+
+                    const emailBody =
+                        encodeURIComponent(
+                            "Hello Yoli's Luxe Scent,\n\n" +
+                            "Name: " + name + "\n" +
+                            "Customer Email: " + email + "\n" +
+                            "Enquiry Type: " + subject + "\n\n" +
+                            "Message:\n" + message + "\n\n" +
+                            "Kind regards,\n" + name
+                        );
+
+
+                    const mailtoLink =
+                        "mailto:" + businessEmail +
+                        "?subject=" + emailSubject +
+                        "&body=" + emailBody;
+
+
+                    window.location.href = mailtoLink;
+
+                });
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
