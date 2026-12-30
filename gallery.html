@@ -5,35 +5,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description"
-          content="Explore the Yoli's Luxe Scent gallery, featuring fragrances, beauty essentials and everyday luxuries.">
-
-    <meta name="theme-color" content="#064E3B">
-
     <title>Gallery | Yoli's Luxe Scent</title>
 
-    <!-- GOOGLE FONTS -->
+    <meta name="description"
+          content="Explore the beauty, fragrance and self-care collections of Yoli's Luxe Scent.">
+
+    <!-- Shared website stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
           rel="stylesheet">
 
-    <!-- MAIN WEBSITE STYLESHEET -->
-    <link rel="stylesheet" href="style.css">
-
     <style>
-
-        /* ==========================================
-           YOLI'S LUXE SCENT
-           GALLERY PAGE
+        /* =========================================
+           YOLI'S LUXE SCENT - GALLERY PAGE
            Developed by SITEWEB SPARKS
-        ========================================== */
+        ========================================= */
 
         :root {
             --gallery-green: #064E3B;
             --gallery-dark: #03382B;
-            --gallery-light: #126B50;
+            --gallery-light-green: #126B50;
             --gallery-gold: #C9A34A;
             --gallery-light-gold: #E0C47E;
             --gallery-cream: #F5F0E6;
@@ -41,111 +37,74 @@
             --gallery-text: #35483D;
         }
 
-        /* PAGE */
-
-        .gallery-page {
+        body {
             background: var(--gallery-white);
-            overflow: hidden;
+            color: var(--gallery-text);
+            font-family: 'DM Sans', sans-serif;
         }
 
-        /* ANNOUNCEMENT BAR */
-
-        .gallery-page .announcement {
-            background: var(--gallery-dark);
-            color: var(--gallery-cream);
-            text-align: center;
-            padding: 11px 15px;
-            font-size: 11px;
-            letter-spacing: 1.5px;
-        }
-
-        /* HEADER */
-
-        .gallery-page .header {
-            background: var(--gallery-white);
-        }
-
-        .gallery-page .logo {
-            text-decoration: none;
-            display: flex;
-            flex-direction: column;
-            line-height: 1.1;
-        }
-
-        .gallery-page .logo-main {
-            font-family: 'Playfair Display', serif;
-            font-size: 25px;
-            color: var(--gallery-green);
-            letter-spacing: 2px;
-        }
-
-        .gallery-page .logo-sub {
-            font-size: 10px;
-            letter-spacing: 4px;
-            color: var(--gallery-gold);
-        }
-
-        /* GALLERY HERO */
+        /* HERO */
 
         .gallery-hero {
             position: relative;
-            min-height: 490px;
+            min-height: 460px;
             padding: 100px 8%;
             display: flex;
-            justify-content: center;
             align-items: center;
+            justify-content: center;
             text-align: center;
             overflow: hidden;
 
             background:
                 linear-gradient(
-                    90deg,
-                    rgba(3, 38, 29, 0.86),
-                    rgba(3, 56, 43, 0.68)
+                    rgba(3, 56, 43, 0.79),
+                    rgba(3, 56, 43, 0.86)
                 ),
-                url("https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1800&q=85")
-                center 48% / cover no-repeat;
+                url("https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=2000&q=85")
+                center/cover no-repeat;
         }
 
-        .gallery-hero::before {
-            content: "";
-            position: absolute;
-            width: 350px;
-            height: 350px;
-            border: 1px solid rgba(224, 196, 126, 0.25);
-            border-radius: 50%;
-            left: -170px;
-            top: 60px;
-        }
-
+        .gallery-hero::before,
         .gallery-hero::after {
             content: "✧";
             position: absolute;
-            right: 9%;
-            bottom: 30px;
-            font-size: 110px;
             color: var(--gallery-light-gold);
-            opacity: 0.5;
+            opacity: 0.65;
+            font-size: 100px;
+            pointer-events: none;
+        }
+
+        .gallery-hero::before {
+            top: 35px;
+            left: 9%;
+        }
+
+        .gallery-hero::after {
+            bottom: 20px;
+            right: 9%;
         }
 
         .gallery-hero-content {
             position: relative;
             z-index: 2;
-            max-width: 850px;
+            max-width: 800px;
         }
 
-        .gallery-hero .eyebrow {
+        .gallery-eyebrow {
             color: var(--gallery-light-gold);
-            margin-bottom: 23px;
+            font-size: 12px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
         }
 
         .gallery-hero h1 {
+            color: #fffaf0;
             font-family: 'Playfair Display', serif;
+            font-size: clamp(42px, 6vw, 76px);
             font-weight: 500;
-            font-size: clamp(45px, 6vw, 75px);
             line-height: 1.15;
-            color: #FCFAF6;
-            margin-bottom: 25px;
+            margin-bottom: 22px;
         }
 
         .gallery-hero h1 span {
@@ -153,30 +112,31 @@
             font-style: italic;
         }
 
-        .gallery-hero-description {
-            color: #F5F0E6;
-            font-size: 15px;
+        .gallery-hero p {
+            color: #f4eee1;
+            font-size: 16px;
             line-height: 1.9;
-            max-width: 660px;
+            max-width: 620px;
             margin: 0 auto;
         }
 
-        .gallery-hero-line {
-            width: 75px;
+        .gallery-decoration {
+            width: 80px;
             height: 2px;
             background: var(--gallery-gold);
-            margin: 30px auto 0;
+            margin: 28px auto 0;
         }
 
         /* INTRODUCTION */
 
         .gallery-intro {
-            padding: 90px 8%;
+            position: relative;
+            padding: 85px 8% 55px;
             text-align: center;
             background:
                 radial-gradient(
-                    circle at 10% 20%,
-                    rgba(201, 163, 74, 0.12),
+                    circle at 5% 20%,
+                    rgba(201, 163, 74, 0.10),
                     transparent 25%
                 ),
                 var(--gallery-cream);
@@ -184,93 +144,81 @@
 
         .gallery-intro h2 {
             font-family: 'Playfair Display', serif;
-            font-size: clamp(32px, 4vw, 48px);
-            font-weight: 500;
             color: var(--gallery-green);
-            line-height: 1.3;
-            margin-bottom: 20px;
-        }
-
-        .gallery-intro h2 span {
-            color: #A17A2D;
-            font-style: italic;
+            font-size: clamp(30px, 4vw, 45px);
+            font-weight: 500;
+            margin-bottom: 18px;
         }
 
         .gallery-intro p {
-            color: #58665B;
-            max-width: 720px;
+            max-width: 690px;
             margin: auto;
-            font-size: 14px;
-            line-height: 2;
+            color: #58665b;
+            font-size: 15px;
+            line-height: 1.9;
         }
 
-        .gallery-divider {
-            width: 65px;
+        .gallery-small-line {
+            width: 55px;
             height: 2px;
             background: var(--gallery-gold);
-            margin: 25px auto;
+            margin: 22px auto;
         }
 
-        /* GALLERY MAIN SECTION */
+        /* COLLECTION FILTERS */
 
         .gallery-section {
-            padding: 85px 7% 100px;
+            padding: 65px 7% 100px;
+            position: relative;
             background: var(--gallery-white);
         }
 
-        .gallery-heading {
+        .gallery-section-heading {
             text-align: center;
-            margin-bottom: 45px;
+            margin-bottom: 35px;
         }
 
-        .gallery-heading .eyebrow {
-            color: #A17A2D;
-            margin-bottom: 15px;
-        }
-
-        .gallery-heading h2 {
+        .gallery-section-heading h2 {
             color: var(--gallery-green);
             font-family: 'Playfair Display', serif;
-            font-size: clamp(32px, 4vw, 46px);
+            font-size: clamp(30px, 4vw, 43px);
             font-weight: 500;
-            margin-bottom: 15px;
+            margin-bottom: 12px;
         }
 
-        .gallery-heading p {
-            color: #647166;
+        .gallery-section-heading p {
+            color: #68756b;
             font-size: 14px;
-            line-height: 1.8;
         }
-
-        /* CATEGORY FILTERS */
 
         .gallery-filters {
             display: flex;
             justify-content: center;
+            align-items: center;
             flex-wrap: wrap;
             gap: 12px;
             margin-bottom: 45px;
         }
 
         .gallery-filter {
-            border: 1px solid rgba(6, 78, 59, 0.3);
+            border: 1px solid rgba(6, 78, 59, 0.25);
             background: transparent;
             color: var(--gallery-green);
+            padding: 11px 22px;
             border-radius: 30px;
-            padding: 12px 23px;
-            font-family: 'DM Sans', sans-serif;
-            font-size: 11px;
-            font-weight: 600;
-            letter-spacing: 0.7px;
             cursor: pointer;
-            transition: 0.3s ease;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
         }
 
         .gallery-filter:hover,
         .gallery-filter.active {
             background: var(--gallery-green);
-            border-color: var(--gallery-green);
             color: white;
+            border-color: var(--gallery-green);
         }
 
         /* GALLERY GRID */
@@ -278,19 +226,20 @@
         .gallery-grid {
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 24px;
-            max-width: 1400px;
+            gap: 25px;
+            max-width: 1350px;
             margin: auto;
         }
 
         .gallery-card {
             position: relative;
-            aspect-ratio: 4 / 5;
             overflow: hidden;
-            border-radius: 4px;
             background: var(--gallery-cream);
-            box-shadow: 0 8px 25px rgba(3, 56, 43, 0.08);
+            border-radius: 5px;
             cursor: pointer;
+            min-height: 300px;
+            aspect-ratio: 4 / 5;
+            box-shadow: 0 8px 25px rgba(3, 56, 43, 0.07);
             transition: transform 0.35s ease,
                         box-shadow 0.35s ease;
         }
@@ -300,14 +249,10 @@
             box-shadow: 0 15px 35px rgba(3, 56, 43, 0.15);
         }
 
-        .gallery-card[hidden] {
-            display: none;
-        }
-
         .gallery-card img {
+            display: block;
             width: 100%;
             height: 100%;
-            display: block;
             object-fit: cover;
             transition: transform 0.7s ease;
         }
@@ -324,16 +269,23 @@
             justify-content: flex-end;
             padding: 25px;
             background: linear-gradient(
-                transparent 40%,
-                rgba(3, 38, 29, 0.82)
+                transparent 35%,
+                rgba(3, 35, 26, 0.78)
             );
             opacity: 0;
             transition: opacity 0.35s ease;
         }
 
-        .gallery-card:hover .gallery-card-overlay,
-        .gallery-card:focus-visible .gallery-card-overlay {
+        .gallery-card:hover .gallery-card-overlay {
             opacity: 1;
+        }
+
+        .gallery-card-overlay h3 {
+            color: white;
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            font-weight: 500;
+            margin-bottom: 5px;
         }
 
         .gallery-card-overlay span {
@@ -341,156 +293,107 @@
             font-size: 10px;
             letter-spacing: 2px;
             text-transform: uppercase;
-            margin-bottom: 8px;
         }
 
-        .gallery-card-overlay h3 {
-            color: #fff;
-            font-family: 'Playfair Display', serif;
-            font-weight: 500;
-            font-size: 23px;
-        }
-
-        .gallery-card:focus-visible {
-            outline: 3px solid var(--gallery-gold);
-            outline-offset: 4px;
-        }
-
-        /* EMPTY FILTER MESSAGE */
-
-        .gallery-empty {
+        .gallery-card[hidden] {
             display: none;
-            text-align: center;
-            padding: 45px 15px;
-            color: var(--gallery-green);
         }
 
-        .gallery-empty.visible {
-            display: block;
-        }
+        /* FEATURED EDITORIAL */
 
-        /* ADD IMAGES INFORMATION */
-
-        .gallery-add-info {
-            max-width: 950px;
-            margin: 65px auto 0;
-            padding: 30px;
-            display: flex;
-            align-items: center;
-            gap: 22px;
-            border: 1px solid rgba(201, 163, 74, 0.45);
-            background: var(--gallery-cream);
-        }
-
-        .gallery-add-icon {
-            flex-shrink: 0;
-            width: 55px;
-            height: 55px;
-            border-radius: 50%;
-            display: grid;
-            place-items: center;
-            background: var(--gallery-green);
-            color: var(--gallery-light-gold);
-            font-size: 25px;
-        }
-
-        .gallery-add-info h3 {
-            color: var(--gallery-green);
-            font-family: 'Playfair Display', serif;
-            font-size: 22px;
-            font-weight: 500;
-            margin-bottom: 7px;
-        }
-
-        .gallery-add-info p {
-            color: #58665B;
-            font-size: 13px;
-            line-height: 1.8;
-        }
-
-        /* FEATURED IMAGE SECTION */
-
-        .gallery-feature {
+        .gallery-editorial {
             display: grid;
             grid-template-columns: 1fr 1fr;
+            min-height: 430px;
             background: var(--gallery-cream);
         }
 
-        .gallery-feature-image {
-            min-height: 480px;
+        .gallery-editorial-image {
+            min-height: 430px;
             overflow: hidden;
         }
 
-        .gallery-feature-image img {
+        .gallery-editorial-image img {
             width: 100%;
             height: 100%;
-            object-fit: cover;
             display: block;
+            object-fit: cover;
         }
 
-        .gallery-feature-content {
-            padding: 70px 12%;
+        .gallery-editorial-content {
             display: flex;
             flex-direction: column;
             justify-content: center;
+            padding: 65px 12%;
         }
 
-        .gallery-feature-content .eyebrow {
-            color: #A17A2D;
+        .gallery-editorial-content .eyebrow {
+            color: #9B772D;
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
             margin-bottom: 18px;
         }
 
-        .gallery-feature-content h2 {
-            font-family: 'Playfair Display', serif;
+        .gallery-editorial-content h2 {
             color: var(--gallery-green);
-            font-weight: 500;
+            font-family: 'Playfair Display', serif;
             font-size: clamp(32px, 4vw, 48px);
-            line-height: 1.3;
+            font-weight: 500;
+            line-height: 1.25;
             margin-bottom: 20px;
         }
 
-        .gallery-feature-content h2 span {
-            color: #A17A2D;
-            font-style: italic;
-        }
-
-        .gallery-feature-content p {
-            color: #58665B;
+        .gallery-editorial-content p {
+            color: #59665c;
+            line-height: 1.9;
             font-size: 14px;
-            line-height: 2;
             margin-bottom: 28px;
         }
 
-        .gallery-feature-content .primary-button {
+        .gallery-shop-link {
+            display: inline-block;
             align-self: flex-start;
+            background: var(--gallery-green);
+            color: white;
+            text-decoration: none;
+            padding: 15px 28px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            border: 1px solid var(--gallery-green);
+            transition: all 0.3s ease;
         }
 
-        /* FINAL CTA */
+        .gallery-shop-link:hover {
+            background: var(--gallery-gold);
+            border-color: var(--gallery-gold);
+            color: var(--gallery-dark);
+        }
+
+        /* CLOSING BANNER */
 
         .gallery-closing {
-            padding: 95px 8%;
+            position: relative;
+            padding: 90px 8%;
             text-align: center;
+            overflow: hidden;
             background:
                 radial-gradient(
                     circle at 90% 10%,
-                    rgba(201, 163, 74, 0.16),
+                    rgba(201, 163, 74, 0.14),
                     transparent 30%
                 ),
                 var(--gallery-dark);
         }
 
-        .gallery-closing .eyebrow {
-            color: var(--gallery-light-gold);
-            margin-bottom: 20px;
-        }
-
         .gallery-closing h2 {
-            color: var(--gallery-white);
+            color: #fffaf0;
             font-family: 'Playfair Display', serif;
+            font-size: clamp(34px, 5vw, 53px);
             font-weight: 500;
-            font-size: clamp(35px, 5vw, 55px);
-            line-height: 1.3;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
         }
 
         .gallery-closing h2 span {
@@ -499,24 +402,23 @@
         }
 
         .gallery-closing p {
-            color: #E8E3D7;
+            color: #e8e3d7;
             font-size: 14px;
-            line-height: 1.9;
-            max-width: 600px;
-            margin: 0 auto 30px;
+            line-height: 1.8;
+            margin-bottom: 30px;
         }
 
         /* LIGHTBOX */
 
         .gallery-lightbox {
-            display: none;
             position: fixed;
             inset: 0;
-            z-index: 10000;
-            background: rgba(2, 25, 18, 0.96);
+            z-index: 9999;
+            display: none;
             align-items: center;
             justify-content: center;
-            padding: 30px;
+            padding: 25px;
+            background: rgba(2, 25, 18, 0.94);
         }
 
         .gallery-lightbox.open {
@@ -525,8 +427,8 @@
 
         .lightbox-content {
             position: relative;
+            max-width: 900px;
             width: 100%;
-            max-width: 1050px;
             text-align: center;
         }
 
@@ -534,36 +436,29 @@
             max-width: 100%;
             max-height: 75vh;
             object-fit: contain;
-            border: 1px solid rgba(224, 196, 126, 0.4);
+            border: 5px solid rgba(255,255,255,0.12);
         }
 
         .lightbox-caption {
-            color: var(--gallery-cream);
+            color: white;
             font-family: 'Playfair Display', serif;
-            font-size: 23px;
-            margin-top: 18px;
-        }
-
-        .lightbox-counter {
-            color: var(--gallery-light-gold);
-            font-size: 11px;
-            letter-spacing: 2px;
-            margin-top: 10px;
+            font-size: 22px;
+            margin-top: 16px;
         }
 
         .lightbox-close,
         .lightbox-prev,
         .lightbox-next {
             position: absolute;
-            border: 1px solid rgba(224, 196, 126, 0.4);
-            background: rgba(255,255,255,0.1);
+            border: none;
+            background: rgba(255,255,255,0.13);
             color: white;
-            width: 48px;
-            height: 48px;
-            border-radius: 50%;
-            font-size: 26px;
             cursor: pointer;
-            transition: 0.25s ease;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            font-size: 25px;
+            transition: background 0.2s ease;
         }
 
         .lightbox-close:hover,
@@ -574,7 +469,7 @@
         }
 
         .lightbox-close {
-            top: -60px;
+            top: -55px;
             right: 0;
         }
 
@@ -592,17 +487,16 @@
             overflow: hidden;
         }
 
-        /* MOBILE */
+        /* RESPONSIVE DESIGN */
 
         @media (max-width: 900px) {
-
             .gallery-grid {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
                 gap: 18px;
             }
 
-            .gallery-feature-content {
-                padding: 50px 8%;
+            .gallery-editorial-content {
+                padding: 45px 8%;
             }
 
             .lightbox-prev {
@@ -615,9 +509,8 @@
         }
 
         @media (max-width: 600px) {
-
             .gallery-hero {
-                min-height: 410px;
+                min-height: 390px;
                 padding: 75px 7%;
             }
 
@@ -625,32 +518,34 @@
                 font-size: 43px;
             }
 
-            .gallery-hero-description {
-                font-size: 13px;
+            .gallery-hero p {
+                font-size: 14px;
             }
 
             .gallery-intro {
-                padding: 65px 7%;
+                padding: 65px 7% 45px;
             }
 
             .gallery-section {
-                padding: 60px 5% 70px;
+                padding: 55px 5% 70px;
             }
 
             .gallery-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
                 gap: 12px;
             }
 
             .gallery-card {
+                min-height: 220px;
                 aspect-ratio: 3 / 4;
             }
 
             .gallery-card-overlay {
                 opacity: 1;
-                padding: 13px;
+                padding: 12px;
                 background: linear-gradient(
-                    transparent 35%,
-                    rgba(3, 38, 29, 0.82)
+                    transparent 45%,
+                    rgba(3, 35, 26, 0.75)
                 );
             }
 
@@ -663,21 +558,16 @@
                 letter-spacing: 1px;
             }
 
-            .gallery-add-info {
-                align-items: flex-start;
-                padding: 22px;
-            }
-
-            .gallery-feature {
+            .gallery-editorial {
                 grid-template-columns: 1fr;
             }
 
-            .gallery-feature-image {
+            .gallery-editorial-image {
                 min-height: 300px;
                 height: 300px;
             }
 
-            .gallery-feature-content {
+            .gallery-editorial-content {
                 padding: 50px 8%;
             }
 
@@ -685,552 +575,396 @@
                 padding: 70px 7%;
             }
 
-            .lightbox-content img {
-                max-height: 65vh;
+            .lightbox-close {
+                right: 0;
             }
 
             .lightbox-prev {
-                top: auto;
-                bottom: -65px;
-                left: 20%;
+                left: 5px;
             }
 
             .lightbox-next {
-                top: auto;
-                bottom: -65px;
-                right: 20%;
+                right: 5px;
             }
 
-            .lightbox-close {
-                top: -55px;
+            .lightbox-content img {
+                max-height: 65vh;
             }
-
-            .lightbox-caption {
-                font-size: 19px;
-            }
-
         }
 
         @media (prefers-reduced-motion: reduce) {
             .gallery-card,
             .gallery-card img,
+            .gallery-card-overlay,
             .gallery-filter {
                 transition: none;
             }
         }
-
     </style>
 </head>
 
+<body>
 
-<body class="gallery-page">
-
-
-    <!-- ==========================================
-         ANNOUNCEMENT BAR
-    =========================================== -->
-
-    <div class="announcement">
-        Where individuality meets elegance. Welcome to Yoli's Luxe Scent.
-    </div>
-
-
-    <!-- ==========================================
-         HEADER
-         MATCHES HOME PAGE
-    =========================================== -->
+    <!-- =========================================
+         HEADER / NAVIGATION
+    ========================================== -->
 
     <header class="header">
-
-        <a href="index.html" class="logo">
-
-            <span class="logo-main">YOLI'S</span>
-
-            <span class="logo-sub">LUXE SCENT</span>
-
-        </a>
-
-
-        <nav class="navigation" id="mainNavigation">
-
-            <a href="index.html">Home</a>
-
-            <a href="shop.html">Shop</a>
-
-            <a href="checkout.html">Checkout</a>
-
-            <a href="gallery.html" class="active">Gallery</a>
-
-            <a href="about & contact.html">About & Contact</a>
-
-        </nav>
-
-
-        <a href="shop.html" class="header-button">
-            Explore Our Collection
-        </a>
-
+        <div class="logo">
+            <a href="index.html">YOLI'S <span>LUXE SCENT</span></a>
+        </div>
 
         <button class="menu-toggle"
                 id="menuToggle"
-                aria-label="Open navigation menu"
+                aria-label="Open navigation"
                 aria-expanded="false">
             ☰
         </button>
 
+        <nav class="navigation" id="mainNavigation">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="about.html">About & Contact</a>
+        </nav>
     </header>
 
 
-    <main>
+    <!-- =========================================
+         HERO
+    ========================================== -->
 
+    <section class="gallery-hero">
 
-        <!-- ======================================
-             HERO
-        ======================================= -->
+        <div class="gallery-hero-content">
 
-        <section class="gallery-hero">
-
-            <div class="gallery-hero-content">
-
-                <p class="eyebrow">
-                    THE ART OF FRAGRANCE & EVERYDAY LUXURY
-                </p>
-
-                <h1>
-                    Discover the Beauty<br>
-                    <span>Beyond the Ordinary.</span>
-                </h1>
-
-                <p class="gallery-hero-description">
-                    A collection of beautiful details, captivating
-                    fragrances and everyday essentials. Explore
-                    inspiration that celebrates individuality,
-                    confidence and timeless elegance.
-                </p>
-
-                <div class="gallery-hero-line"></div>
-
+            <div class="gallery-eyebrow">
+                Yoli's Luxe Scent
             </div>
 
-        </section>
-
-
-        <!-- ======================================
-             INTRODUCTION
-        ======================================= -->
-
-        <section class="gallery-intro">
-
-            <p class="eyebrow">
-                A CLOSER LOOK AT OUR WORLD
-            </p>
-
-            <h2>
-                Beauty in Every Detail.<br>
-                Elegance in <span>Every Moment.</span>
-            </h2>
-
-            <div class="gallery-divider"></div>
+            <h1>
+                The Beauty of
+                <span>Everyday Luxury</span>
+            </h1>
 
             <p>
-                At Yoli's Luxe Scent, beauty is found in the
-                details. From distinctive fragrances to
-                everyday beauty essentials, every collection
-                offers an opportunity to discover something
-                that feels uniquely yours.
-
-                Take a moment to explore our world.
+                Discover the details, fragrances and little luxuries
+                that make every day feel special. A celebration of
+                beauty, self-care and timeless elegance.
             </p>
 
-        </section>
+            <div class="gallery-decoration"></div>
 
+        </div>
 
-        <!-- ======================================
-             GALLERY
-        ======================================= -->
+    </section>
 
-        <section class="gallery-section" id="gallery">
 
-            <div class="gallery-heading">
+    <!-- =========================================
+         INTRODUCTION
+    ========================================== -->
 
-                <p class="eyebrow">
-                    CURATED WITH YOU IN MIND
-                </p>
+    <section class="gallery-intro">
 
-                <h2>Explore Our Gallery</h2>
+        <h2>A Collection of Beautiful Moments</h2>
 
-                <p>
-                    Discover the collections, details and
-                    inspirations behind Yoli's Luxe Scent.
-                </p>
+        <div class="gallery-small-line"></div>
 
-            </div>
+        <p>
+            Every detail tells a story. Explore our visual collection
+            of beauty essentials, fragrance inspirations and
+            self-care moments. Find inspiration, discover your
+            favourites and enjoy a little luxury.
+        </p>
 
+    </section>
 
-            <!-- CATEGORY FILTERS -->
 
-            <div class="gallery-filters">
+    <!-- =========================================
+         GALLERY COLLECTION
+    ========================================== -->
 
-                <button class="gallery-filter active"
-                        data-filter="all">
-                    All Collections
-                </button>
+    <section class="gallery-section">
 
-                <button class="gallery-filter"
-                        data-filter="perfumes">
-                    Perfumes
-                </button>
+        <div class="gallery-section-heading">
 
-                <button class="gallery-filter"
-                        data-filter="body">
-                    Lotions & Body Care
-                </button>
+            <h2>Explore Our Gallery</h2>
 
-                <button class="gallery-filter"
-                        data-filter="beauty">
-                    Makeup & Beauty
-                </button>
+            <p>
+                A closer look at beauty, fragrance and everyday elegance.
+            </p>
 
-            </div>
+        </div>
 
 
-            <!-- ==================================
-                 ADD YOUR IMAGES HERE
+        <!-- FILTER BUTTONS -->
 
-                 To add another image:
-                 1. Copy one gallery-card.
-                 2. Change its category.
-                 3. Change its image URL.
-                 4. Change the image title.
-            =================================== -->
+        <div class="gallery-filters">
 
-            <div class="gallery-grid" id="galleryGrid">
+            <button class="gallery-filter active"
+                    data-filter="all">
+                All
+            </button>
 
+            <button class="gallery-filter"
+                    data-filter="beauty">
+                Beauty
+            </button>
 
-                <!-- PERFUMES -->
+            <button class="gallery-filter"
+                    data-filter="body">
+                Body & Self-Care
+            </button>
 
-                <div class="gallery-card"
-                     data-category="perfumes"
-                     data-title="The Beauty of Fragrance"
-                     tabindex="0">
+            <button class="gallery-filter"
+                    data-filter="fragrance">
+                Fragrance
+            </button>
 
-                    <img
-                        src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85"
-                        alt="Perfume collection"
-                        loading="lazy">
+            <button class="gallery-filter"
+                    data-filter="lifestyle">
+                Lifestyle
+            </button>
 
-                    <div class="gallery-card-overlay">
+        </div>
 
-                        <span>Fragrance Collection</span>
 
-                        <h3>The Beauty of Fragrance</h3>
+        <!-- IMAGE GRID -->
 
-                    </div>
+        <div class="gallery-grid" id="galleryGrid">
 
-                </div>
+            <!-- BEAUTY -->
 
-
-                <div class="gallery-card"
-                     data-category="perfumes"
-                     data-title="Distinctly Yours"
-                     tabindex="0">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=85"
-                        alt="Elegant fragrance bottles"
-                        loading="lazy">
-
-                    <div class="gallery-card-overlay">
-
-                        <span>Signature Scents</span>
-
-                        <h3>Distinctly Yours</h3>
-
-                    </div>
-
-                </div>
-
-
-                <div class="gallery-card"
-                     data-category="perfumes"
-                     data-title="A Lasting Impression"
-                     tabindex="0">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=85"
-                        alt="Luxury perfume photography"
-                        loading="lazy">
-
-                    <div class="gallery-card-overlay">
-
-                        <span>Fragrance Collection</span>
-
-                        <h3>A Lasting Impression</h3>
-
-                    </div>
-
-                </div>
-
-
-                <!-- LOTIONS & BODY CARE -->
-
-                <div class="gallery-card"
-                     data-category="body"
-                     data-title="Everyday Care"
-                     tabindex="0">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
-                        alt="Body care and lotion products"
-                        loading="lazy">
-
-                    <div class="gallery-card-overlay">
-
-                        <span>Body & Self-Care</span>
-
-                        <h3>Everyday Care</h3>
-
-                    </div>
-
-                </div>
-
-
-                <div class="gallery-card"
-                     data-category="body"
-                     data-title="Moments of Relaxation"
-                     tabindex="0">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=85"
-                        alt="Relaxing spa inspiration"
-                        loading="lazy">
-
-                    <div class="gallery-card-overlay">
-
-                        <span>Self-Care</span>
-
-                        <h3>Moments of Relaxation</h3>
-
-                    </div>
-
-                </div>
-
-
-                <div class="gallery-card"
-                     data-category="body"
-                     data-title="A Touch of Indulgence"
-                     tabindex="0">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85"
-                        alt="Body care and beauty essentials"
-                        loading="lazy">
-
-                    <div class="gallery-card-overlay">
-
-                        <span>Body Collection</span>
-
-                        <h3>A Touch of Indulgence</h3>
-
-                    </div>
-
-                </div>
-
-
-                <!-- MAKEUP & BEAUTY -->
-
-                <div class="gallery-card"
-                     data-category="beauty"
-                     data-title="Beauty Without Limits"
-                     tabindex="0">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85"
-                        alt="Makeup and beauty collection"
-                        loading="lazy">
-
-                    <div class="gallery-card-overlay">
-
-                        <span>Makeup & Beauty</span>
-
-                        <h3>Beauty Without Limits</h3>
-
-                    </div>
-
-                </div>
-
-
-                <div class="gallery-card"
-                     data-category="beauty"
-                     data-title="Your Beauty Ritual"
-                     tabindex="0">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=900&q=85"
-                        alt="Skincare and beauty products"
-                        loading="lazy">
-
-                    <div class="gallery-card-overlay">
-
-                        <span>Beauty Collection</span>
-
-                        <h3>Your Beauty Ritual</h3>
-
-                    </div>
-
-                </div>
-
-
-                <div class="gallery-card"
-                     data-category="beauty"
-                     data-title="The Little Details"
-                     tabindex="0">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=85"
-                        alt="Beauty and skincare inspiration"
-                        loading="lazy">
-
-                    <div class="gallery-card-overlay">
-
-                        <span>Beauty Collection</span>
-
-                        <h3>The Little Details</h3>
-
-                    </div>
-
-                </div>
-
-
-                <!--
-                    ADD MORE IMAGES BELOW THIS LINE.
-
-                    Copy a complete gallery-card above.
-                    Keep data-category as one of:
-                    perfumes, body, beauty.
-
-                    The image will automatically appear
-                    in the All Collections filter and
-                    its matching category filter.
-                -->
-
-
-            </div>
-
-
-            <!-- EMPTY MESSAGE -->
-
-            <div class="gallery-empty" id="galleryEmpty">
-
-                <h3>More beautiful moments are coming.</h3>
-
-                <p>There are currently no images in this collection.</p>
-
-            </div>
-
-
-            <!-- ADD IMAGES SECTION -->
-
-            <div class="gallery-add-info">
-
-                <div class="gallery-add-icon">
-                    ✧
-                </div>
-
-                <div>
-
-                    <h3>Always Something New to Discover</h3>
-
-                    <p>
-                        Our gallery can grow as new products,
-                        collections and beautiful moments arrive.
-                        New photographs can be added to the gallery
-                        at any time to keep the collection fresh.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ======================================
-             FEATURED EDITORIAL
-        ======================================= -->
-
-        <section class="gallery-feature">
-
-            <div class="gallery-feature-image">
+            <div class="gallery-card"
+                 data-category="beauty"
+                 data-title="The Beauty Collection">
 
                 <img
-                    src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1200&q=85"
-                    alt="Beauty and lifestyle inspiration"
+                    src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+                    alt="Beauty and skincare collection"
                     loading="lazy">
 
-            </div>
-
-
-            <div class="gallery-feature-content">
-
-                <p class="eyebrow">
-                    THE BEAUTY OF INDIVIDUALITY
-                </p>
-
-                <h2>
-                    Make an Impression.<br>
-                    Embrace Your <span>Individuality.</span>
-                </h2>
-
-                <p>
-                    Your personal style is a reflection of
-                    who you are. Discover fragrances and
-                    beauty essentials that complement your
-                    personality and make everyday moments
-                    feel special.
-                </p>
-
-                <a href="shop.html" class="primary-button">
-                    Explore Our Collection →
-                </a>
+                <div class="gallery-card-overlay">
+                    <h3>Beauty Essentials</h3>
+                    <span>Beauty Collection</span>
+                </div>
 
             </div>
 
-        </section>
+
+            <div class="gallery-card"
+                 data-category="beauty"
+                 data-title="A Touch of Beauty">
+
+                <img
+                    src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=900&q=85"
+                    alt="Elegant skincare products"
+                    loading="lazy">
+
+                <div class="gallery-card-overlay">
+                    <h3>A Touch of Beauty</h3>
+                    <span>Beauty Collection</span>
+                </div>
+
+            </div>
 
 
-        <!-- ======================================
-             FINAL CTA
-        ======================================= -->
+            <!-- BODY & SELF-CARE -->
 
-        <section class="gallery-closing">
+            <div class="gallery-card"
+                 data-category="body"
+                 data-title="Everyday Self-Care">
 
-            <p class="eyebrow">
-                YOUR NEXT DISCOVERY STARTS HERE
-            </p>
+                <img
+                    src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85"
+                    alt="Body care and self-care products"
+                    loading="lazy">
+
+                <div class="gallery-card-overlay">
+                    <h3>Everyday Self-Care</h3>
+                    <span>Body Collection</span>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card"
+                 data-category="body"
+                 data-title="Moments of Relaxation">
+
+                <img
+                    src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=85"
+                    alt="Relaxing self-care and spa inspiration"
+                    loading="lazy">
+
+                <div class="gallery-card-overlay">
+                    <h3>Moments of Relaxation</h3>
+                    <span>Self-Care</span>
+                </div>
+
+            </div>
+
+
+            <!-- FRAGRANCE -->
+
+            <div class="gallery-card"
+                 data-category="fragrance"
+                 data-title="The Art of Fragrance">
+
+                <img
+                    src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85"
+                    alt="Luxury fragrance bottle"
+                    loading="lazy">
+
+                <div class="gallery-card-overlay">
+                    <h3>The Art of Fragrance</h3>
+                    <span>Fragrance Collection</span>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card"
+                 data-category="fragrance"
+                 data-title="Signature Scents">
+
+                <img
+                    src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=85"
+                    alt="Perfume and fragrance collection"
+                    loading="lazy">
+
+                <div class="gallery-card-overlay">
+                    <h3>Signature Scents</h3>
+                    <span>Fragrance Collection</span>
+                </div>
+
+            </div>
+
+
+            <!-- LIFESTYLE -->
+
+            <div class="gallery-card"
+                 data-category="lifestyle"
+                 data-title="The Little Details">
+
+                <img
+                    src="https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=900&q=85"
+                    alt="Elegant lifestyle and beauty arrangement"
+                    loading="lazy">
+
+                <div class="gallery-card-overlay">
+                    <h3>The Little Details</h3>
+                    <span>Lifestyle Inspiration</span>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card"
+                 data-category="lifestyle"
+                 data-title="Beauty in Every Detail">
+
+                <img
+                    src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=900&q=85"
+                    alt="Beauty lifestyle photography"
+                    loading="lazy">
+
+                <div class="gallery-card-overlay">
+                    <h3>Beauty in Every Detail</h3>
+                    <span>Lifestyle Inspiration</span>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card"
+                 data-category="beauty"
+                 data-title="A Beautiful Routine">
+
+                <img
+                    src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=85"
+                    alt="Beauty and skincare routine"
+                    loading="lazy">
+
+                <div class="gallery-card-overlay">
+                    <h3>A Beautiful Routine</h3>
+                    <span>Beauty Collection</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         EDITORIAL FEATURE
+    ========================================== -->
+
+    <section class="gallery-editorial">
+
+        <div class="gallery-editorial-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1200&q=85"
+                alt="Luxury beauty and fragrance lifestyle"
+                loading="lazy">
+
+        </div>
+
+        <div class="gallery-editorial-content">
+
+            <div class="eyebrow">
+                Your Everyday Luxury
+            </div>
 
             <h2>
-                Find Something<br>
-                <span>Worth Remembering.</span>
+                Beauty Begins With
+                The Little Things.
             </h2>
 
             <p>
-                Explore our collection and discover
-                something that feels distinctly yours.
+                Make time for yourself. Celebrate your personal style
+                and enjoy the small details that bring beauty into
+                your everyday routine.
             </p>
 
-            <a href="shop.html" class="primary-button">
-                Explore the Collection →
+            <a href="shop.html" class="gallery-shop-link">
+                Explore The Shop
             </a>
 
-        </section>
+        </div>
 
-    </main>
+    </section>
 
 
-    <!-- ==========================================
-         LIGHTBOX IMAGE VIEWER
-    =========================================== -->
+    <!-- =========================================
+         CLOSING SECTION
+    ========================================== -->
+
+    <section class="gallery-closing">
+
+        <h2>
+            Find Your
+            <span>Everyday Luxury.</span>
+        </h2>
+
+        <p>
+            Discover something beautiful and make every moment
+            a little more special.
+        </p>
+
+        <a href="shop.html" class="gallery-shop-link">
+            Discover Our Collection
+        </a>
+
+    </section>
+
+
+    <!-- =========================================
+         IMAGE LIGHTBOX
+    ========================================== -->
 
     <div class="gallery-lightbox"
          id="galleryLightbox"
@@ -1258,10 +992,6 @@
                  id="lightboxCaption">
             </div>
 
-            <div class="lightbox-counter"
-                 id="lightboxCounter">
-            </div>
-
             <button class="lightbox-next"
                     id="lightboxNext"
                     aria-label="Next image">
@@ -1273,76 +1003,55 @@
     </div>
 
 
-    <!-- ==========================================
+    <!-- =========================================
          FOOTER
-         MATCHES HOME PAGE
-    =========================================== -->
+    ========================================== -->
 
     <footer class="footer">
 
         <div class="footer-content">
 
-
             <div class="footer-brand">
-
-                <a href="index.html" class="footer-logo">
-                    YOLI'S LUXE SCENT
-                </a>
+                <h2>YOLI'S LUXE SCENT</h2>
 
                 <p>
-                    Elegance in Every Detail.
+                    A little luxury, a little elegance,
+                    and a beautiful touch of everyday self-care.
                 </p>
-
-                <p class="footer-description">
-                    A growing business inspired by a passion
-                    for fragrance, beauty and individuality.
-
-                    Bringing distinctive finds and everyday
-                    luxuries closer to you.
-                </p>
-
             </div>
-
 
             <div class="footer-links">
 
                 <h3>Explore</h3>
 
                 <a href="index.html">Home</a>
-
                 <a href="shop.html">Shop</a>
-
-                <a href="about & contact.html">About & Contact</a>
-
                 <a href="gallery.html">Gallery</a>
+                <a href="about.html">About & Contact</a>
 
             </div>
-
 
             <div class="footer-links">
 
                 <h3>Discover</h3>
 
-                <a href="shop.html">Our Products</a>
-
-                <a href="gallery.html">Our Gallery</a>
-
-                <a href="about & contact.html">Get in Touch</a>
+                <a href="shop.html">Beauty</a>
+                <a href="shop.html">Body & Self-Care</a>
+                <a href="shop.html">Fragrance</a>
 
             </div>
 
         </div>
 
-
         <div class="footer-bottom">
 
             <p>
-                © 2026 Yoli's Luxe Scent. All rights reserved.
+                &copy; <span id="galleryYear"></span>
+                Yoli's Luxe Scent. All Rights Reserved.
             </p>
 
-            <p class="developer-credit">
-                Website designed & developed by
-
+            <p>
+                Developed by
                 <a href="https://belindaoncrunch.co.za"
                    target="_blank"
                    rel="noopener noreferrer">
@@ -1355,58 +1064,41 @@
     </footer>
 
 
-    <!-- SHARED WEBSITE JAVASCRIPT -->
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
 
     <script src="script.js"></script>
 
-
-    <!-- GALLERY JAVASCRIPT -->
-
     <script>
-
         document.addEventListener("DOMContentLoaded", function () {
 
+            /* CURRENT YEAR */
 
-            /* ======================================
-               GALLERY FILTERS
-            ======================================= */
+            document.getElementById("galleryYear").textContent =
+                new Date().getFullYear();
+
+
+            /* GALLERY FILTERS */
 
             const filterButtons =
                 document.querySelectorAll(".gallery-filter");
 
             const galleryCards =
-                Array.from(
-                    document.querySelectorAll(".gallery-card")
-                );
-
-            const galleryEmpty =
-                document.getElementById("galleryEmpty");
-
-
-            function getVisibleCards() {
-
-                return galleryCards.filter(card =>
-                    !card.hidden
-                );
-
-            }
-
+                document.querySelectorAll(".gallery-card");
 
             filterButtons.forEach(button => {
 
                 button.addEventListener("click", function () {
 
-                    const selectedFilter =
+                    const selectedCategory =
                         this.dataset.filter;
 
-                    filterButtons.forEach(filter => {
-
-                        filter.classList.remove("active");
-
-                    });
+                    filterButtons.forEach(btn =>
+                        btn.classList.remove("active")
+                    );
 
                     this.classList.add("active");
-
 
                     galleryCards.forEach(card => {
 
@@ -1414,25 +1106,17 @@
                             card.dataset.category;
 
                         card.hidden =
-                            selectedFilter !== "all" &&
-                            category !== selectedFilter;
+                            selectedCategory !== "all" &&
+                            category !== selectedCategory;
 
                     });
-
-
-                    galleryEmpty.classList.toggle(
-                        "visible",
-                        getVisibleCards().length === 0
-                    );
 
                 });
 
             });
 
 
-            /* ======================================
-               LIGHTBOX ELEMENTS
-            ======================================= */
+            /* LIGHTBOX */
 
             const lightbox =
                 document.getElementById("galleryLightbox");
@@ -1443,9 +1127,6 @@
             const lightboxCaption =
                 document.getElementById("lightboxCaption");
 
-            const lightboxCounter =
-                document.getElementById("lightboxCounter");
-
             const closeButton =
                 document.getElementById("lightboxClose");
 
@@ -1455,56 +1136,42 @@
             const nextButton =
                 document.getElementById("lightboxNext");
 
+            const visibleCards = () =>
+                Array.from(galleryCards).filter(card =>
+                    !card.hidden
+                );
 
             let currentIndex = 0;
 
 
-            /* ======================================
-               DISPLAY SELECTED IMAGE
-            ======================================= */
-
             function showImage(index) {
 
-                const visibleCards = getVisibleCards();
+                const cards = visibleCards();
 
-                if (visibleCards.length === 0) return;
+                if (!cards.length) return;
 
                 currentIndex =
-                    (index + visibleCards.length) %
-                    visibleCards.length;
+                    (index + cards.length) % cards.length;
 
-                const selectedCard =
-                    visibleCards[currentIndex];
+                const selectedCard = cards[currentIndex];
 
                 const image =
                     selectedCard.querySelector("img");
 
-
                 lightboxImage.src = image.src;
-
                 lightboxImage.alt = image.alt;
 
                 lightboxCaption.textContent =
-                    selectedCard.dataset.title || image.alt;
-
-                lightboxCounter.textContent =
-                    `${currentIndex + 1} / ${visibleCards.length}`;
+                    selectedCard.dataset.title;
 
             }
 
 
-            /* ======================================
-               OPEN IMAGE VIEWER
-            ======================================= */
-
             function openLightbox(card) {
 
-                const visibleCards = getVisibleCards();
+                const cards = visibleCards();
 
-                currentIndex =
-                    visibleCards.indexOf(card);
-
-                if (currentIndex < 0) return;
+                currentIndex = cards.indexOf(card);
 
                 showImage(currentIndex);
 
@@ -1517,10 +1184,6 @@
             }
 
 
-            /* ======================================
-               CLOSE IMAGE VIEWER
-            ======================================= */
-
             function closeLightbox() {
 
                 lightbox.classList.remove("open");
@@ -1532,10 +1195,6 @@
             }
 
 
-            /* ======================================
-               IMAGE CLICK EVENTS
-            ======================================= */
-
             galleryCards.forEach(card => {
 
                 card.addEventListener("click", function () {
@@ -1544,14 +1203,9 @@
 
                 });
 
+                card.setAttribute("tabindex", "0");
 
                 card.setAttribute("role", "button");
-
-                card.setAttribute(
-                    "aria-label",
-                    "View " + card.dataset.title
-                );
-
 
                 card.addEventListener("keydown", function(event) {
 
@@ -1559,11 +1213,8 @@
                         event.key === "Enter" ||
                         event.key === " "
                     ) {
-
                         event.preventDefault();
-
                         openLightbox(this);
-
                     }
 
                 });
@@ -1571,82 +1222,80 @@
             });
 
 
-            /* ======================================
-               PREVIOUS AND NEXT
-            ======================================= */
+            closeButton.addEventListener(
+                "click",
+                closeLightbox
+            );
 
-            previousButton.addEventListener("click", function () {
+            previousButton.addEventListener("click", function() {
 
                 showImage(currentIndex - 1);
 
             });
 
-
-            nextButton.addEventListener("click", function () {
+            nextButton.addEventListener("click", function() {
 
                 showImage(currentIndex + 1);
 
             });
 
 
-            /* ======================================
-               CLOSE BUTTON
-            ======================================= */
-
-            closeButton.addEventListener(
-                "click",
-                closeLightbox
-            );
-
-
-            /* ======================================
-               CLICK OUTSIDE IMAGE TO CLOSE
-            ======================================= */
-
             lightbox.addEventListener("click", function(event) {
 
                 if (event.target === lightbox) {
-
                     closeLightbox();
-
                 }
 
             });
 
-
-            /* ======================================
-               KEYBOARD CONTROLS
-            ======================================= */
 
             document.addEventListener("keydown", function(event) {
 
                 if (!lightbox.classList.contains("open")) return;
 
                 if (event.key === "Escape") {
-
                     closeLightbox();
-
                 }
 
                 if (event.key === "ArrowRight") {
-
                     showImage(currentIndex + 1);
-
                 }
 
                 if (event.key === "ArrowLeft") {
-
                     showImage(currentIndex - 1);
-
                 }
 
             });
 
 
-        });
+            /* MOBILE NAVIGATION */
 
+            const menuToggle =
+                document.getElementById("menuToggle");
+
+            const mainNavigation =
+                document.getElementById("mainNavigation");
+
+            if (menuToggle && mainNavigation) {
+
+                menuToggle.addEventListener("click", function() {
+
+                    const isOpen =
+                        mainNavigation.classList.toggle("active");
+
+                    menuToggle.setAttribute(
+                        "aria-expanded",
+                        String(isOpen)
+                    );
+
+                });
+
+            }
+
+        });
     </script>
 
 </body>
 </html>
+
 
