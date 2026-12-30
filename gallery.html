@@ -5,11 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Discover Yoli's Luxe Scent, your destination for captivating fragrances, beauty essentials and everyday luxuries. Explore a collection inspired by individuality, confidence and timeless elegance.">
+    <meta name="description" content="Discover Yoli's Luxe Scent, your destination for captivating fragrances, beauty essentials and everyday luxuries.">
 
     <meta name="theme-color" content="#064E3B">
 
-    <title>Yoli's Luxe Scent | Discover Your Signature</title>
+    <title>Yoli's Luxe Scent | Gallery</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,44 +17,8 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
-</head>
 
-<body>
-
-    <!-- ANNOUNCEMENT BAR -->
-    <div class="announcement">
-        Where individuality meets elegance. Welcome to Yoli's Luxe Scent.
-    </div>
-
-
-    <!-- HEADER -->
-    <header class="header">
-
-        <a href="index.html" class="logo">
-            <span class="logo-main">YOLI'S</span>
-            <span class="logo-sub">LUXE SCENT</span>
-        </a>
-
-        <nav class="navigation" id="mainNavigation">
-            <a href="index.html" class="active">Home</a>
-            <a href="shop.html">Shop</a>
-            <a href="checkout.html">Checkout</a>
-            <a href="gallery.html">Gallery</a>
-            <a href="about & contact.html">About & Contact</a>
-        </nav>
-
-        <a href="shop.html" class="header-button">
-            Explore Our Collection
-        </a>
-
-        <button class="menu-toggle"
-                id="menuToggle"
-                aria-label="Open navigation menu"
-                aria-expanded="false">
-            ☰
-        </button>
-
-    </header>
+    <style>
         /* =========================================
            YOLI'S LUXE SCENT - GALLERY PAGE
            Developed by SITEWEB SPARKS
@@ -199,7 +163,7 @@
             margin: 22px auto;
         }
 
-        /* COLLECTION FILTERS */
+        /* GALLERY SECTION */
 
         .gallery-section {
             padding: 65px 7% 100px;
@@ -224,6 +188,8 @@
             color: #68756b;
             font-size: 14px;
         }
+
+        /* FILTER BUTTONS */
 
         .gallery-filters {
             display: flex;
@@ -253,6 +219,12 @@
             background: var(--gallery-green);
             color: white;
             border-color: var(--gallery-green);
+        }
+
+        .gallery-filter:focus-visible,
+        .gallery-card:focus-visible {
+            outline: 3px solid var(--gallery-gold);
+            outline-offset: 4px;
         }
 
         /* GALLERY GRID */
@@ -330,10 +302,10 @@
         }
 
         .gallery-card[hidden] {
-            display: none;
+            display: none !important;
         }
 
-        /* FEATURED EDITORIAL */
+        /* EDITORIAL FEATURE */
 
         .gallery-editorial {
             display: grid;
@@ -442,12 +414,17 @@
             margin-bottom: 30px;
         }
 
+        .gallery-closing .gallery-shop-link {
+            display: inline-block;
+            float: none;
+        }
+
         /* LIGHTBOX */
 
         .gallery-lightbox {
             position: fixed;
             inset: 0;
-            z-index: 9999;
+            z-index: 99999;
             display: none;
             align-items: center;
             justify-content: center;
@@ -467,6 +444,8 @@
         }
 
         .lightbox-content img {
+            display: block;
+            margin: auto;
             max-width: 100%;
             max-height: 75vh;
             object-fit: contain;
@@ -478,6 +457,13 @@
             font-family: 'Playfair Display', serif;
             font-size: 22px;
             margin-top: 16px;
+        }
+
+        .lightbox-counter {
+            color: var(--gallery-light-gold);
+            font-size: 12px;
+            margin-top: 8px;
+            letter-spacing: 2px;
         }
 
         .lightbox-close,
@@ -493,6 +479,7 @@
             border-radius: 50%;
             font-size: 25px;
             transition: background 0.2s ease;
+            z-index: 2;
         }
 
         .lightbox-close:hover,
@@ -615,14 +602,20 @@
 
             .lightbox-prev {
                 left: 5px;
+                top: 40%;
             }
 
             .lightbox-next {
                 right: 5px;
+                top: 40%;
             }
 
             .lightbox-content img {
                 max-height: 65vh;
+            }
+
+            .lightbox-caption {
+                font-size: 18px;
             }
         }
 
@@ -637,36 +630,48 @@
     </style>
 </head>
 
-<body>
+<body class="gallery-page">
 
-    <!-- =========================================
-         HEADER / NAVIGATION
-    ========================================== -->
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement">
+        Where individuality meets elegance. Welcome to Yoli's Luxe Scent.
+    </div>
+
+
+    <!-- CORRECT WEBSITE HEADER -->
 
     <header class="header">
-        <div class="logo">
-            <a href="index.html">YOLI'S <span>LUXE SCENT</span></a>
-        </div>
 
-        <button class="menu-toggle"
-                id="menuToggle"
-                aria-label="Open navigation"
-                aria-expanded="false">
-            ☰
-        </button>
+        <a href="index.html" class="logo">
+            <span class="logo-main">YOLI'S</span>
+            <span class="logo-sub">LUXE SCENT</span>
+        </a>
 
         <nav class="navigation" id="mainNavigation">
             <a href="index.html">Home</a>
             <a href="shop.html">Shop</a>
-            <a href="gallery.html" class="active">Gallery</a>
-            <a href="about.html">About & Contact</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="gallery.html" class="active" aria-current="page">Gallery</a>
+            <a href="about & contact.html">About & Contact</a>
         </nav>
+
+        <a href="shop.html" class="header-button">
+            Explore Our Collection
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="mainNavigation">
+            ☰
+        </button>
+
     </header>
 
 
-    <!-- =========================================
-         HERO
-    ========================================== -->
+    <!-- HERO -->
 
     <section class="gallery-hero">
 
@@ -694,9 +699,7 @@
     </section>
 
 
-    <!-- =========================================
-         INTRODUCTION
-    ========================================== -->
+    <!-- INTRODUCTION -->
 
     <section class="gallery-intro">
 
@@ -714,9 +717,7 @@
     </section>
 
 
-    <!-- =========================================
-         GALLERY COLLECTION
-    ========================================== -->
+    <!-- GALLERY COLLECTION -->
 
     <section class="gallery-section">
 
@@ -733,30 +734,40 @@
 
         <!-- FILTER BUTTONS -->
 
-        <div class="gallery-filters">
+        <div class="gallery-filters" aria-label="Filter gallery images">
 
-            <button class="gallery-filter active"
-                    data-filter="all">
+            <button type="button"
+                    class="gallery-filter active"
+                    data-filter="all"
+                    aria-pressed="true">
                 All
             </button>
 
-            <button class="gallery-filter"
-                    data-filter="beauty">
+            <button type="button"
+                    class="gallery-filter"
+                    data-filter="beauty"
+                    aria-pressed="false">
                 Beauty
             </button>
 
-            <button class="gallery-filter"
-                    data-filter="body">
+            <button type="button"
+                    class="gallery-filter"
+                    data-filter="body"
+                    aria-pressed="false">
                 Body & Self-Care
             </button>
 
-            <button class="gallery-filter"
-                    data-filter="fragrance">
+            <button type="button"
+                    class="gallery-filter"
+                    data-filter="fragrance"
+                    aria-pressed="false">
                 Fragrance
             </button>
 
-            <button class="gallery-filter"
-                    data-filter="lifestyle">
+            <button type="button"
+                    class="gallery-filter"
+                    data-filter="lifestyle"
+                    aria-pressed="false">
                 Lifestyle
             </button>
 
@@ -771,7 +782,10 @@
 
             <div class="gallery-card"
                  data-category="beauty"
-                 data-title="The Beauty Collection">
+                 data-title="The Beauty Collection"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View The Beauty Collection">
 
                 <img
                     src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
@@ -788,7 +802,10 @@
 
             <div class="gallery-card"
                  data-category="beauty"
-                 data-title="A Touch of Beauty">
+                 data-title="A Touch of Beauty"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View A Touch of Beauty">
 
                 <img
                     src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=900&q=85"
@@ -807,7 +824,10 @@
 
             <div class="gallery-card"
                  data-category="body"
-                 data-title="Everyday Self-Care">
+                 data-title="Everyday Self-Care"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View Everyday Self-Care">
 
                 <img
                     src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85"
@@ -824,7 +844,10 @@
 
             <div class="gallery-card"
                  data-category="body"
-                 data-title="Moments of Relaxation">
+                 data-title="Moments of Relaxation"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View Moments of Relaxation">
 
                 <img
                     src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=85"
@@ -843,7 +866,10 @@
 
             <div class="gallery-card"
                  data-category="fragrance"
-                 data-title="The Art of Fragrance">
+                 data-title="The Art of Fragrance"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View The Art of Fragrance">
 
                 <img
                     src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85"
@@ -860,7 +886,10 @@
 
             <div class="gallery-card"
                  data-category="fragrance"
-                 data-title="Signature Scents">
+                 data-title="Signature Scents"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View Signature Scents">
 
                 <img
                     src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=85"
@@ -879,7 +908,10 @@
 
             <div class="gallery-card"
                  data-category="lifestyle"
-                 data-title="The Little Details">
+                 data-title="The Little Details"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View The Little Details">
 
                 <img
                     src="https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=900&q=85"
@@ -896,7 +928,10 @@
 
             <div class="gallery-card"
                  data-category="lifestyle"
-                 data-title="Beauty in Every Detail">
+                 data-title="Beauty in Every Detail"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View Beauty in Every Detail">
 
                 <img
                     src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=900&q=85"
@@ -911,9 +946,14 @@
             </div>
 
 
+            <!-- ADDITIONAL BEAUTY IMAGE -->
+
             <div class="gallery-card"
                  data-category="beauty"
-                 data-title="A Beautiful Routine">
+                 data-title="A Beautiful Routine"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View A Beautiful Routine">
 
                 <img
                     src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=85"
@@ -932,9 +972,7 @@
     </section>
 
 
-    <!-- =========================================
-         EDITORIAL FEATURE
-    ========================================== -->
+    <!-- EDITORIAL FEATURE -->
 
     <section class="gallery-editorial">
 
@@ -973,9 +1011,7 @@
     </section>
 
 
-    <!-- =========================================
-         CLOSING SECTION
-    ========================================== -->
+    <!-- CLOSING SECTION -->
 
     <section class="gallery-closing">
 
@@ -996,25 +1032,26 @@
     </section>
 
 
-    <!-- =========================================
-         IMAGE LIGHTBOX
-    ========================================== -->
+    <!-- IMAGE LIGHTBOX -->
 
     <div class="gallery-lightbox"
          id="galleryLightbox"
          role="dialog"
          aria-modal="true"
-         aria-label="Gallery image viewer">
+         aria-label="Gallery image viewer"
+         aria-hidden="true">
 
         <div class="lightbox-content">
 
-            <button class="lightbox-close"
+            <button type="button"
+                    class="lightbox-close"
                     id="lightboxClose"
                     aria-label="Close image viewer">
                 &times;
             </button>
 
-            <button class="lightbox-prev"
+            <button type="button"
+                    class="lightbox-prev"
                     id="lightboxPrev"
                     aria-label="Previous image">
                 &#8249;
@@ -1026,7 +1063,12 @@
                  id="lightboxCaption">
             </div>
 
-            <button class="lightbox-next"
+            <div class="lightbox-counter"
+                 id="lightboxCounter">
+            </div>
+
+            <button type="button"
+                    class="lightbox-next"
                     id="lightboxNext"
                     aria-label="Next image">
                 &#8250;
@@ -1037,18 +1079,14 @@
     </div>
 
 
-    <!-- =========================================
-         FOOTER
-    ========================================== -->
+    <!-- CORRECT WEBSITE FOOTER -->
 
-   
-    <!-- FOOTER -->
     <footer class="footer">
 
         <div class="footer-content">
 
-
             <!-- BRAND INFORMATION -->
+
             <div class="footer-brand">
 
                 <a href="index.html" class="footer-logo">
@@ -1070,48 +1108,48 @@
             </div>
 
 
-
             <!-- MAIN LINKS -->
+
             <div class="footer-links">
 
                 <h3>Explore</h3>
 
                 <a href="index.html">Home</a>
                 <a href="shop.html">Shop</a>
-                <a href="about.html">About Us</a>
+                <a href="about & contact.html">About & Contact</a>
                 <a href="gallery.html">Gallery</a>
-                <a href="contact.html">Contact</a>
+                <a href="checkout.html">Checkout</a>
 
             </div>
 
 
-
             <!-- DISCOVER LINKS -->
+
             <div class="footer-links">
 
                 <h3>Discover</h3>
 
                 <a href="shop.html">Our Products</a>
                 <a href="gallery.html">Our Gallery</a>
-                <a href="contact.html">Get in Touch</a>
+                <a href="about & contact.html">Get in Touch</a>
 
             </div>
-
 
         </div>
 
 
-
         <!-- FOOTER BOTTOM -->
+
         <div class="footer-bottom">
 
             <p>
-                © 2026 Yoli's Luxe Scent. All rights reserved.
+                © <span id="galleryYear"></span>
+                Yoli's Luxe Scent. All rights reserved.
             </p>
 
             <p class="developer-credit">
                 Website designed & developed by
-                <a href="#" target="_blank" rel="noopener noreferrer">
+                <a href="#" rel="noopener noreferrer">
                     SITEWEB SPARKS
                 </a>
             </p>
@@ -1121,53 +1159,119 @@
     </footer>
 
 
-    <script src="script.js"></script>
-
-
     <!-- =========================================
-         JAVASCRIPT
+         GALLERY JAVASCRIPT
     ========================================== -->
-
-    <script src="script.js"></script>
 
     <script>
         document.addEventListener("DOMContentLoaded", function () {
 
-            /* CURRENT YEAR */
+            /* =====================================
+               AUTOMATIC COPYRIGHT YEAR
+            ===================================== */
 
-            document.getElementById("galleryYear").textContent =
-                new Date().getFullYear();
+            const yearElement = document.getElementById("galleryYear");
+
+            if (yearElement) {
+                yearElement.textContent = new Date().getFullYear();
+            }
 
 
-            /* GALLERY FILTERS */
+            /* =====================================
+               MOBILE NAVIGATION
+            ===================================== */
+
+            const menuToggle =
+                document.getElementById("menuToggle");
+
+            const mainNavigation =
+                document.getElementById("mainNavigation");
+
+            if (menuToggle && mainNavigation) {
+
+                menuToggle.addEventListener("click", function () {
+
+                    const isOpen =
+                        mainNavigation.classList.toggle("active");
+
+                    menuToggle.setAttribute(
+                        "aria-expanded",
+                        String(isOpen)
+                    );
+
+                    menuToggle.setAttribute(
+                        "aria-label",
+                        isOpen
+                            ? "Close navigation menu"
+                            : "Open navigation menu"
+                    );
+
+                });
+
+                // Close the menu after selecting a page.
+
+                mainNavigation.querySelectorAll("a").forEach(link => {
+
+                    link.addEventListener("click", function () {
+
+                        mainNavigation.classList.remove("active");
+
+                        menuToggle.setAttribute("aria-expanded", "false");
+
+                        menuToggle.setAttribute(
+                            "aria-label",
+                            "Open navigation menu"
+                        );
+
+                    });
+
+                });
+
+            }
+
+
+            /* =====================================
+               GALLERY FILTERS
+            ===================================== */
 
             const filterButtons =
                 document.querySelectorAll(".gallery-filter");
 
             const galleryCards =
-                document.querySelectorAll(".gallery-card");
+                Array.from(document.querySelectorAll(".gallery-card"));
 
             filterButtons.forEach(button => {
 
                 button.addEventListener("click", function () {
 
-                    const selectedCategory =
-                        this.dataset.filter;
+                    const selectedCategory = this.dataset.filter;
 
-                    filterButtons.forEach(btn =>
-                        btn.classList.remove("active")
-                    );
+                    // Update active button.
+
+                    filterButtons.forEach(btn => {
+
+                        btn.classList.remove("active");
+
+                        btn.setAttribute("aria-pressed", "false");
+
+                    });
 
                     this.classList.add("active");
 
+                    this.setAttribute("aria-pressed", "true");
+
+
+                    // Show only images belonging to the selected category.
+
                     galleryCards.forEach(card => {
 
-                        const category =
-                            card.dataset.category;
+                        const category = card.dataset.category;
 
-                        card.hidden =
-                            selectedCategory !== "all" &&
-                            category !== selectedCategory;
+                        const shouldShow =
+                            selectedCategory === "all" ||
+                            category === selectedCategory;
+
+                        card.hidden = !shouldShow;
 
                     });
 
@@ -1176,7 +1280,9 @@
             });
 
 
-            /* LIGHTBOX */
+            /* =====================================
+               LIGHTBOX ELEMENTS
+            ===================================== */
 
             const lightbox =
                 document.getElementById("galleryLightbox");
@@ -1187,6 +1293,9 @@
             const lightboxCaption =
                 document.getElementById("lightboxCaption");
 
+            const lightboxCounter =
+                document.getElementById("lightboxCounter");
+
             const closeButton =
                 document.getElementById("lightboxClose");
 
@@ -1196,19 +1305,29 @@
             const nextButton =
                 document.getElementById("lightboxNext");
 
-            const visibleCards = () =>
-                Array.from(galleryCards).filter(card =>
-                    !card.hidden
-                );
-
             let currentIndex = 0;
 
+            let previouslyFocusedElement = null;
+
+
+            // Only use cards that are currently visible.
+
+            function getVisibleCards() {
+
+                return galleryCards.filter(card => !card.hidden);
+
+            }
+
+
+            /* =====================================
+               DISPLAY LIGHTBOX IMAGE
+            ===================================== */
 
             function showImage(index) {
 
-                const cards = visibleCards();
+                const cards = getVisibleCards();
 
-                if (!cards.length) return;
+                if (cards.length === 0) return;
 
                 currentIndex =
                     (index + cards.length) % cards.length;
@@ -1218,24 +1337,40 @@
                 const image =
                     selectedCard.querySelector("img");
 
-                lightboxImage.src = image.src;
+                if (!image) return;
+
+                lightboxImage.src = image.currentSrc || image.src;
+
                 lightboxImage.alt = image.alt;
 
                 lightboxCaption.textContent =
-                    selectedCard.dataset.title;
+                    selectedCard.dataset.title || image.alt;
+
+                lightboxCounter.textContent =
+                    (currentIndex + 1) + " / " + cards.length;
 
             }
 
 
+            /* =====================================
+               OPEN LIGHTBOX
+            ===================================== */
+
             function openLightbox(card) {
 
-                const cards = visibleCards();
+                const cards = getVisibleCards();
 
                 currentIndex = cards.indexOf(card);
+
+                if (currentIndex === -1) return;
+
+                previouslyFocusedElement = document.activeElement;
 
                 showImage(currentIndex);
 
                 lightbox.classList.add("open");
+
+                lightbox.setAttribute("aria-hidden", "false");
 
                 document.body.classList.add("lightbox-open");
 
@@ -1244,16 +1379,33 @@
             }
 
 
+            /* =====================================
+               CLOSE LIGHTBOX
+            ===================================== */
+
             function closeLightbox() {
 
                 lightbox.classList.remove("open");
+
+                lightbox.setAttribute("aria-hidden", "true");
 
                 document.body.classList.remove("lightbox-open");
 
                 lightboxImage.src = "";
 
+                if (
+                    previouslyFocusedElement &&
+                    typeof previouslyFocusedElement.focus === "function"
+                ) {
+                    previouslyFocusedElement.focus();
+                }
+
             }
 
+
+            /* =====================================
+               GALLERY CARD EVENTS
+            ===================================== */
 
             galleryCards.forEach(card => {
 
@@ -1263,18 +1415,17 @@
 
                 });
 
-                card.setAttribute("tabindex", "0");
-
-                card.setAttribute("role", "button");
-
                 card.addEventListener("keydown", function(event) {
 
                     if (
                         event.key === "Enter" ||
                         event.key === " "
                     ) {
+
                         event.preventDefault();
+
                         openLightbox(this);
+
                     }
 
                 });
@@ -1282,16 +1433,22 @@
             });
 
 
+            /* =====================================
+               LIGHTBOX BUTTON EVENTS
+            ===================================== */
+
             closeButton.addEventListener(
                 "click",
                 closeLightbox
             );
+
 
             previousButton.addEventListener("click", function() {
 
                 showImage(currentIndex - 1);
 
             });
+
 
             nextButton.addEventListener("click", function() {
 
@@ -1300,62 +1457,55 @@
             });
 
 
+            /* =====================================
+               CLOSE WHEN CLICKING OUTSIDE IMAGE
+            ===================================== */
+
             lightbox.addEventListener("click", function(event) {
 
                 if (event.target === lightbox) {
+
                     closeLightbox();
+
                 }
 
             });
 
+
+            /* =====================================
+               KEYBOARD CONTROLS
+            ===================================== */
 
             document.addEventListener("keydown", function(event) {
 
                 if (!lightbox.classList.contains("open")) return;
 
                 if (event.key === "Escape") {
+
                     closeLightbox();
+
                 }
 
                 if (event.key === "ArrowRight") {
+
+                    event.preventDefault();
+
                     showImage(currentIndex + 1);
+
                 }
 
                 if (event.key === "ArrowLeft") {
+
+                    event.preventDefault();
+
                     showImage(currentIndex - 1);
+
                 }
 
             });
-
-
-            /* MOBILE NAVIGATION */
-
-            const menuToggle =
-                document.getElementById("menuToggle");
-
-            const mainNavigation =
-                document.getElementById("mainNavigation");
-
-            if (menuToggle && mainNavigation) {
-
-                menuToggle.addEventListener("click", function() {
-
-                    const isOpen =
-                        mainNavigation.classList.toggle("active");
-
-                    menuToggle.setAttribute(
-                        "aria-expanded",
-                        String(isOpen)
-                    );
-
-                });
-
-            }
 
         });
     </script>
 
 </body>
 </html>
-
-
