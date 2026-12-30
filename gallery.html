@@ -5,22 +5,56 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Gallery | Yoli's Luxe Scent</title>
+    <meta name="description" content="Discover Yoli's Luxe Scent, your destination for captivating fragrances, beauty essentials and everyday luxuries. Explore a collection inspired by individuality, confidence and timeless elegance.">
 
-    <meta name="description"
-          content="Explore the beauty, fragrance and self-care collections of Yoli's Luxe Scent.">
+    <meta name="theme-color" content="#064E3B">
 
-    <!-- Shared website stylesheet -->
-    <link rel="stylesheet" href="style.css">
+    <title>Yoli's Luxe Scent | Discover Your Signature</title>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
-          rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <style>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+        Where individuality meets elegance. Welcome to Yoli's Luxe Scent.
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <span class="logo-main">YOLI'S</span>
+            <span class="logo-sub">LUXE SCENT</span>
+        </a>
+
+        <nav class="navigation" id="mainNavigation">
+            <a href="index.html" class="active">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about & contact.html">About & Contact</a>
+        </nav>
+
+        <a href="shop.html" class="header-button">
+            Explore Our Collection
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+            ☰
+        </button>
+
+    </header>
         /* =========================================
            YOLI'S LUXE SCENT - GALLERY PAGE
            Developed by SITEWEB SPARKS
@@ -1007,54 +1041,77 @@
          FOOTER
     ========================================== -->
 
+   
+    <!-- FOOTER -->
     <footer class="footer">
 
         <div class="footer-content">
 
+
+            <!-- BRAND INFORMATION -->
             <div class="footer-brand">
-                <h2>YOLI'S LUXE SCENT</h2>
+
+                <a href="index.html" class="footer-logo">
+                    YOLI'S LUXE SCENT
+                </a>
 
                 <p>
-                    A little luxury, a little elegance,
-                    and a beautiful touch of everyday self-care.
+                    Elegance in Every Detail.
                 </p>
+
+                <p class="footer-description">
+                    A growing business inspired by a passion
+                    for fragrance, beauty and individuality.
+
+                    Bringing distinctive finds and everyday
+                    luxuries closer to you.
+                </p>
+
             </div>
 
+
+
+            <!-- MAIN LINKS -->
             <div class="footer-links">
 
                 <h3>Explore</h3>
 
                 <a href="index.html">Home</a>
                 <a href="shop.html">Shop</a>
+                <a href="about.html">About Us</a>
                 <a href="gallery.html">Gallery</a>
-                <a href="about.html">About & Contact</a>
+                <a href="contact.html">Contact</a>
 
             </div>
 
+
+
+            <!-- DISCOVER LINKS -->
             <div class="footer-links">
 
                 <h3>Discover</h3>
 
-                <a href="shop.html">Beauty</a>
-                <a href="shop.html">Body & Self-Care</a>
-                <a href="shop.html">Fragrance</a>
+                <a href="shop.html">Our Products</a>
+                <a href="gallery.html">Our Gallery</a>
+                <a href="contact.html">Get in Touch</a>
 
             </div>
 
+
         </div>
 
+
+
+        <!-- FOOTER BOTTOM -->
         <div class="footer-bottom">
 
             <p>
-                &copy; <span id="galleryYear"></span>
-                Yoli's Luxe Scent. All Rights Reserved.
+                © 2026 Yoli's Luxe Scent. All rights reserved.
             </p>
 
-            <p>
-                Developed by
-                <a href="https://belindaoncrunch.co.za"
-                   target="_blank"
-                   rel="noopener noreferrer">
+            <p class="developer-credit">
+                Website designed & developed by
+                <a href="#" target="_blank" rel="noopener noreferrer">
                     SITEWEB SPARKS
                 </a>
             </p>
@@ -1062,6 +1119,9 @@
         </div>
 
     </footer>
+
+
+    <script src="script.js"></script>
 
 
     <!-- =========================================
