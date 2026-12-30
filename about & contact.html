@@ -63,25 +63,22 @@
 
         /* ==========================================
            HEADER
-           Keep consistent with Gallery page
+           Uses the shared Gallery header styling
         ========================================== */
 
         .about-page .header {
             position: relative;
             z-index: 1000;
-            background: var(--about-cream);
         }
 
-        .about-page .navigation a.active {
-            color: var(--about-gold);
-        }
+        /* Do not override the desktop header background,
+           logo, navigation or button colours here.
+           Those styles come from the shared style.css. */
 
         .about-page .menu-toggle {
             display: none;
             background: transparent;
             border: none;
-            color: var(--about-green);
-            font-size: 27px;
             cursor: pointer;
         }
 
@@ -666,7 +663,7 @@
 
         /* ==========================================
            FOOTER
-           Keep consistent with Gallery page
+           Matching Gallery page
         ========================================== */
 
         .about-page .footer {
@@ -694,6 +691,7 @@
 
         /* ==========================================
            MOBILE NAVIGATION
+           Matching Gallery page behaviour
         ========================================== */
 
         @media (max-width: 900px) {
@@ -705,6 +703,9 @@
 
             .about-page .menu-toggle {
                 display: block;
+                color: var(--about-green);
+                font-size: 27px;
+                padding: 5px 10px;
             }
 
             .about-page .header .navigation {
@@ -898,6 +899,7 @@
 
     <!-- ==========================================
          HEADER
+         Same structure as Gallery page
     ========================================== -->
 
     <header class="header">
@@ -1166,8 +1168,6 @@
 
         <div class="contact-layout">
 
-            <!-- CONTACT INFORMATION -->
-
             <div class="contact-information">
 
                 <h3>
@@ -1224,8 +1224,6 @@
 
             </div>
 
-
-            <!-- CONTACT FORM -->
 
             <div class="contact-form-area">
 
